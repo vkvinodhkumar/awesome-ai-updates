@@ -1,13 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-11-28 08:01:49
+Last Updated: 2026-11-28 16:58:19
 
-- **GPT-6:** A frontier-class multi-modal large language model featuring enhanced multi-step reasoning, program execution, and domain-specific capabilities.
-- **Codex:** An AI model designed specifically to interpret, write, and execute software code based on natural language instructions.
-- **Astra:** OpenAI’s contextual agent architecture built for multimodal interaction and real-time data processing.
-- **Dots (AI Assistants):** Specialized, persistent digital agents configured to carry out predefined personal or organizational workflows autonomously.
-- **Trainium3:** AWS’s custom-designed machine learning hardware chip, tailored specifically for high-throughput model training and inference.
-- **LTX-2.5:** An open video generation model designed to create high-fidelity video sequences from text prompts or visual inputs.
-- **llama.cpp:** An open-source, highly efficient software library that enables LLM inference with low resource overhead across various CPU and GPU hardware platforms.
-- **Nemotron 3.5 Parse:** NVIDIA's specialized model architecture designed for processing, understanding, and extracting structured information from complex documents.
-- **Multi-Agent Systems (Swarms):** A software architecture where multiple autonomous AI agents interact, divide tasks, and collaborate to solve multi-faceted problems.
+*   **Inference:** The process of running a trained AI model to make predictions or generate content; the "active" phase of an AI.
+*   **Fine-Tuning:** The process of taking a pre-trained model and training it further on a smaller, specific dataset to improve performance in a narrow task.
+*   **Agentic/Agent:** A system that can take actions, make decisions, and use tools to achieve a high-level goal independently.
+*   **Repository (Repo):** A digital storage location for software code, usually managed via version control systems.
+*   **Binding Affinity:** In biology, a measure of how strongly a molecule (like a protein) attaches to a target; crucial for drug efficacy.
+*   **Latency:** The delay between a user’s prompt and the AI’s response; "Faster Inference" means lower latency.
