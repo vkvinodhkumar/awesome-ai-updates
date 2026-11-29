@@ -1,9 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-11-28 22:51:32
+Last Updated: 2026-11-29 03:48:26
 
-- **Protein-Design Capabilities:** The ability of an AI model to generate novel amino acid sequences and predict 3D molecular structures that can physically bind to target molecules in medical research.
-- **Autonomous Coding Agents:** AI programs designed to write, test, refactor, and deploy code automatically across softare systems with minimal direct human intervention.
-- **Trainium3:** AWS’s proprietary microchip optimized specifically for deep learning model training and high-performance inference.
-- **llama.cpp:** A popular lightweight, open-source software library that allows Large Language Models to run efficiently on standard consumer computer processors and graphics cards.
-- **Multi-Agent Systems (Swarms/Flocks):** Software frameworks where multiple specialized AI agents communicate, delegate tasks, and collaborate together to solve complex, multi-step problems.
+- **GPT-6:** OpenAI's next-generation frontier model family designed with advanced reasoning capabilities across multimodal and scientific domains.
+- **AI Agent (or "Dot"):** An autonomous software module that receives high-level goals, formulates plans, executes tools, and resolves issues with minimal human intervention.
+- **Multi-Agent Systems (Swarms):** An architectural design where multiple specialized AI agents interact and coordinate to solve complex problems collectively.
+- **Trainium3:** Amazon Web Services' (AWS) custom-designed microchip optimized for training and serving large deep learning models.
+- **llama.cpp:** An open-source, highly efficient software library designed to run large language models locally on standard PC hardware with low memory requirements.
+- **Nemotron 3.5 Parse:** NVIDIA's specialized open model architecture designed for parsing and extracting structured information from complex enterprise documents.
