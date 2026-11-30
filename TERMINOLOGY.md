@@ -1,10 +1,13 @@
 # AI Terminology
 
-Last Updated: 2026-11-29 21:51:14
+Last Updated: 2026-11-30 03:31:38
 
-- **Intrinsic Protein Design:** The ability of an AI model to generate functional biological protein structures natively using internal reasoning and sequence prediction, without requiring external specialized biological algorithms.
-- **Dots / Autonomous Dots:** Discrete, task-oriented AI agents designed to handle specialized administrative, research, or operational workflows autonomously within a business framework.
-- **Multi-Agent Systems (Swarms / Gangs):** Architectures where multiple specialized AI agents communicate, delegate sub-tasks, and collaborate with one another to complete complex goals.
-- **llama.cpp:** A popular open-source software library that enables efficient, local execution of large language models on standard consumer hardware (CPUs and GPUs) with minimal setup.
-- **AWS Trainium3:** The third generation of Amazon Web Services' custom-designed microchips built specifically for deep learning model training and inference.
-- **Nemotron 3.5 Parse:** A domain-specific AI model suite optimized for extracting, parsing, and structuring text and data from complex document formats.
+- **GPT-6:** OpenAI's frontier artificial intelligence model designed with enhanced reasoning, coding, and multi-domain problem-solving capabilities.
+- **Protein-Design Capabilities:** The ability of an AI model to generate novel 3D molecular structures and amino acid sequences capable of biological interaction.
+- **Coding Agents:** Autonomous software programs that read, write, test, and manage software code across repositories with minimal human intervention.
+- **Dots / Autonomous Workflow Agents:** Lightweight, purpose-built AI entities designed to perform specific operational workflows autonomously (e.g., proposal writing, inbox management).
+- **AWS Trainium3:** AWS's custom-built silicon microchip designed specifically for cost-effective deep learning model training and high-performance inference.
+- **LTX-2.5:** An open, generative AI model engineered to produce high-resolution video content from textual prompts.
+- **llama.cpp:** A lightweight, open-source C/C++ software library that enables efficient execution of Large Language Models locally on standard consumer CPUs and GPUs.
+- **Nemotron 3.5 Parse:** NVIDIA's specialized open model family designed to extract and parse structured data from unstructured enterprise documents.
+- **Multi-Agent Systems (Swarms / Flocks / Gangs):** Architectural patterns where multiple specialized AI agents collaborate, communicate, and distribute workloads to accomplish end-to-end goals.
