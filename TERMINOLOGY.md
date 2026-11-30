@@ -1,13 +1,12 @@
 # AI Terminology
 
-Last Updated: 2026-11-30 03:31:38
+Last Updated: 2026-11-30 15:46:55
 
-- **GPT-6:** OpenAI's frontier artificial intelligence model designed with enhanced reasoning, coding, and multi-domain problem-solving capabilities.
-- **Protein-Design Capabilities:** The ability of an AI model to generate novel 3D molecular structures and amino acid sequences capable of biological interaction.
-- **Coding Agents:** Autonomous software programs that read, write, test, and manage software code across repositories with minimal human intervention.
-- **Dots / Autonomous Workflow Agents:** Lightweight, purpose-built AI entities designed to perform specific operational workflows autonomously (e.g., proposal writing, inbox management).
-- **AWS Trainium3:** AWS's custom-built silicon microchip designed specifically for cost-effective deep learning model training and high-performance inference.
-- **LTX-2.5:** An open, generative AI model engineered to produce high-resolution video content from textual prompts.
-- **llama.cpp:** A lightweight, open-source C/C++ software library that enables efficient execution of Large Language Models locally on standard consumer CPUs and GPUs.
-- **Nemotron 3.5 Parse:** NVIDIA's specialized open model family designed to extract and parse structured data from unstructured enterprise documents.
-- **Multi-Agent Systems (Swarms / Flocks / Gangs):** Architectural patterns where multiple specialized AI agents collaborate, communicate, and distribute workloads to accomplish end-to-end goals.
+- **GPT-6:** A advanced generation of Large Language Models developed by OpenAI, characterized by high-level intrinsic reasoning and task execution across multi-step workflows.
+- **Protein Design:** The process of using computational models to invent novel amino acid sequences that fold into predictable biological structures to target specific biological processes.
+- **Autonomous AI Agents ("Dots"):** Software modules driven by AI models that act independently to achieve specified goals, perform research, manage communications, and trigger actions without continuous manual human input.
+- **Vision-Language Model (VLM):** An artificial intelligence model trained to process and cross-reference both visual information (images, diagrams, documents) and natural language simultaneously.
+- **Trainium3:** AWS’s custom-designed machine learning accelerator chip tailored specifically for high-efficiency deep learning model training and inference.
+- **llama.cpp:** An open-source, highly optimized software library designed to run large language models locally on minimal computer hardware with lower memory consumption.
+- **Edge AI:** Running artificial intelligence processing algorithms locally on on-device hardware (phones, embedded chips, local servers) rather than sending data to central cloud servers.
+- **Targeted AI Improvement (AutoFA):** Algorithmic techniques focused on fine-tuning micro-behaviors or specific knowledge domains within an AI model without degrading its baseline skills or overall performance.
