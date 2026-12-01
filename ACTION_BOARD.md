@@ -1,8 +1,7 @@
 # AI Action Board
 
-Last Updated: 2026-11-30 15:46:55
+Last Updated: 2026-12-01 07:00:53
 
-1. **Pilot Enterprise Software Agents:** Initiate trial deployments of agent-based maintenance tools across non-critical internal code repositories.
-2. **Audit Compute Costs:** Benchmark existing AI inference workloads against alternative hardware options (AWS Trainium3, local open-source models via `llama.cpp`) to optimize operational margins.
-3. **Deploy Specialized Micro-Models:** Replace generic LLM APIs with compact, specialized models (e.g., Granite Docling V2) for routine visual and document processing workflows.
-4. **Establish AI Output Guardrails:** Formulate validation standards for synthetic scientific, code, and sales outputs before integration into production environments.
+1. **Audit Document Pipelines**: Evaluate replacing legacy OCR solutions with compact Vision-Language Models (e.g., Docling V2).
+2. **Review AI Safety Compliance**: Benchmark internal autonomous agent deployments against emerging international human-in-the-loop safety frameworks.
+3. **Pilot Edge Infrastructure**: Test small open-weight hybrid models on edge hardware to reduce enterprise latency and compute overhead.
