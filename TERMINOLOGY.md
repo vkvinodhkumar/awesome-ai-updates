@@ -1,9 +1,9 @@
 # AI Terminology
 
-Last Updated: 2026-12-01 07:00:53
+Last Updated: 2026-12-02 04:40:00
 
-- **Agentic Web**: Web applications and interfaces that continuously generate, adapt, and take autonomous actions based on real-time user behavior rather than serving static pre-built pages.
-- **Intrinsic Protein Design**: The ability of a general-purpose AI model to generate valid biological molecular structures directly through reasoning and code generation without relying on external, domain-specific tools.
-- **Vision-Language Model (VLM)**: An AI model trained to process and interpret visual images and textual information simultaneously.
-- **Dots (Micro-Agents)**: Lightweight, task-specific autonomous AI agents designed to handle focused background workflows and operational follow-ups.
-- **Edge AI**: Running artificial intelligence algorithms locally on hardware devices (such as sensors, phones, or local servers) rather than relying on central cloud data centers.
+- **Agentic Web:** A digital environment where websites dynamically adapt, structure, and curate content in real-time based on individual user intent using autonomous AI agents.
+- **Deep Research Agent:** An AI model designed to autonomously execute multi-step research tasks, such as querying databases, synthesizing sources, and writing detailed reports.
+- **Vision-Language Model (VLM):** An AI model capable of processing and understanding both visual inputs (e.g., document layouts, images) and text simultaneously.
+- **Intrinsic Protein-Design Capabilities:** The inherent ability of a foundational model to predict and generate viable biological structures (proteins) based on textual or programmatic prompts without requiring a specialized third-party engine.
+- **Automated Feedback Alignment (AutoFA):** Techniques that automatically adjust AI model outputs based on evaluation metrics, reducing the need for human-annotated feedback loops.
