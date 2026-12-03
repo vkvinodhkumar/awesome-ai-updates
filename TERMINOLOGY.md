@@ -1,9 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-02 04:40:00
+Last Updated: 2026-12-03 05:13:25
 
-- **Agentic Web:** A digital environment where websites dynamically adapt, structure, and curate content in real-time based on individual user intent using autonomous AI agents.
-- **Deep Research Agent:** An AI model designed to autonomously execute multi-step research tasks, such as querying databases, synthesizing sources, and writing detailed reports.
-- **Vision-Language Model (VLM):** An AI model capable of processing and understanding both visual inputs (e.g., document layouts, images) and text simultaneously.
-- **Intrinsic Protein-Design Capabilities:** The inherent ability of a foundational model to predict and generate viable biological structures (proteins) based on textual or programmatic prompts without requiring a specialized third-party engine.
-- **Automated Feedback Alignment (AutoFA):** Techniques that automatically adjust AI model outputs based on evaluation metrics, reducing the need for human-annotated feedback loops.
+*   **Frontier Intelligence:** The highest level of current AI capability, specifically models designed for complex reasoning and problem-solving.
+*   **Dot:** A personalized, specialized AI agent tailored to a specific user or business function, often equipped with specific context or data.
+*   **Post-Quantum Cryptography:** New encryption methods designed to be secure even against powerful future quantum computers that could break today's standard encryption.
+*   **VLM (Vision-Language Model):** An AI model capable of understanding and analyzing both text and images simultaneously.
+*   **ASR (Automatic Speech Recognition):** The technology that enables machines to transcribe human speech into text.
+*   **Reinforcement Learning:** A method of training AI where the model learns by receiving "rewards" for correct actions, allowing it to get better at tasks like web navigation through trial and error.
