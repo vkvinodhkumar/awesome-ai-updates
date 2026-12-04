@@ -1,13 +1,14 @@
 # AI Terminology
 
-Last Updated: 2026-12-04 06:05:55
+Last Updated: 2026-12-04 15:02:21
 
-- **Alignment:** The process of training and engineering AI models to ensure their actions and outputs conform to human intentions, safety rules, and ethical standards.
-- **Adversarial Auditing (Red-Teaming):** A evaluation method where testers deliberately attempt to trick, bypass, or exploit an AI model's guardrails to uncover vulnerabilities.
-- **Static Evals:** Standardized, fixed test sets used to evaluate an AI model's performance at a specific point in time.
-- **Frontier Intelligence / Frontier Models:** The most advanced, highly capable AI models operating at the cutting edge of reasoning, problem-solving, and task execution.
-- **On-Device / Edge AI:** Running AI software directly on local hardware (e.g., smartphones, laptops, IoT devices) without transmitting data to centralized cloud servers.
-- **Vision-Language Model (VLM):** An AI model capable of processing and analyzing both visual data (images, video) and natural language text simultaneously.
-- **3D Grounding:** An AI capability that allows a system to identify and map the physical, three-dimensional location of objects in space rather than just analyzing flat 2D images.
-- **Sub-1B Model:** An AI model containing fewer than one billion parameters, engineered for high efficiency, fast execution speed, and low memory usage.
-- **Automatic Speech Recognition (ASR):** Technology that converts spoken human voice into written text in real time.
+- **Alignment:** The process of training and verifying that an AI system's actions, goals, and outputs match human safety standards and intended values.
+- **Static Evals:** Standardized, fixed test sets used to evaluate an AI model's knowledge, capability, or safety at a specific moment in time.
+- **Adversarial Auditing:** A security and safety process where testers deliberately attempt to trigger failures, safety bypasses, or unexpected outputs from an AI model.
+- **Frontier Intelligence / Frontier Reasoning Models:** State-of-the-art AI models operating at the advanced edge of capability, capable of complex problem-solving and logic.
+- **On-Device AI:** Running AI models directly on local hardware (like smartphones, laptops, or sensors) rather than sending data to cloud servers.
+- **Vision-Language Model (VLM):** An AI model capable of simultaneously processing, interpreting, and generating both text and visual inputs (images or video).
+- **Sub-1B Parameter Model:** Compact AI models containing fewer than one billion parameters, designed to run efficiently on low-resource devices.
+- **3D Grounding:** The ability of an AI model to perceive, identify, and locate objects within three-dimensional spatial coordinates.
+- **Automatic Speech Recognition (ASR):** Software technology that transcribes spoken audio into written text.
+- **Multilingual Benchmark:** A suite of test datasets across multiple languages used to assess an AI model's global performance and linguistic accuracy.
