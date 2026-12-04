@@ -1,14 +1,13 @@
 # AI Terminology
 
-Last Updated: 2026-12-04 15:02:21
+Last Updated: 2026-12-04 22:36:08
 
-- **Alignment:** The process of training and verifying that an AI system's actions, goals, and outputs match human safety standards and intended values.
-- **Static Evals:** Standardized, fixed test sets used to evaluate an AI model's knowledge, capability, or safety at a specific moment in time.
-- **Adversarial Auditing:** A security and safety process where testers deliberately attempt to trigger failures, safety bypasses, or unexpected outputs from an AI model.
-- **Frontier Intelligence / Frontier Reasoning Models:** State-of-the-art AI models operating at the advanced edge of capability, capable of complex problem-solving and logic.
-- **On-Device AI:** Running AI models directly on local hardware (like smartphones, laptops, or sensors) rather than sending data to cloud servers.
-- **Vision-Language Model (VLM):** An AI model capable of simultaneously processing, interpreting, and generating both text and visual inputs (images or video).
-- **Sub-1B Parameter Model:** Compact AI models containing fewer than one billion parameters, designed to run efficiently on low-resource devices.
-- **3D Grounding:** The ability of an AI model to perceive, identify, and locate objects within three-dimensional spatial coordinates.
-- **Automatic Speech Recognition (ASR):** Software technology that transcribes spoken audio into written text.
-- **Multilingual Benchmark:** A suite of test datasets across multiple languages used to assess an AI model's global performance and linguistic accuracy.
+- **Alignment:** The practice of designing AI systems so that their decisions, actions, and outputs reliably match human intentions, safety guidelines, and operational goals.
+- **Static Evaluations (Evals):** Standardized, fixed test suites used to measure an AI model's baseline performance, accuracy, and safety at a specific moment in time.
+- **Adversarial Auditing:** A security testing method where human experts deliberately attempt to trick, bypass, or break an AI model's safety constraints to find hidden vulnerabilities (also known as red-teaming).
+- **Frontier Intelligence / Frontier Reasoning Models:** Highly advanced AI systems engineered to carry out multi-step logic, abstract reasoning, and complex problem-solving beyond basic pattern matching.
+- **Physical AI / Edge AI:** AI systems optimized to run directly on local physical hardware—such as microchips inside robots, smartphones, or sensors—without relying on external cloud servers.
+- **Vision-Language Model (VLM):** An AI model capable of simultaneously processing, understanding, and relating both image/video inputs and textual instructions.
+- **3D Grounding:** The capacity of an AI vision system to map object concepts to actual three-dimensional spatial coordinates in a physical space.
+- **Sub-1B Model:** An ultra-compact artificial intelligence model containing fewer than one billion parameters, tailored for low computational overhead and quick execution.
+- **Multilingual Benchmark:** A standardized testing suit designed to evaluate how accurately an AI operates across different human languages rather than relying solely on English evaluations.
