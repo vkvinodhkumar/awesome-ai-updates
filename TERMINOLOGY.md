@@ -1,10 +1,13 @@
 # AI Terminology
 
-Last Updated: 2026-12-03 05:13:25
+Last Updated: 2026-12-04 06:05:55
 
-*   **Frontier Intelligence:** The highest level of current AI capability, specifically models designed for complex reasoning and problem-solving.
-*   **Dot:** A personalized, specialized AI agent tailored to a specific user or business function, often equipped with specific context or data.
-*   **Post-Quantum Cryptography:** New encryption methods designed to be secure even against powerful future quantum computers that could break today's standard encryption.
-*   **VLM (Vision-Language Model):** An AI model capable of understanding and analyzing both text and images simultaneously.
-*   **ASR (Automatic Speech Recognition):** The technology that enables machines to transcribe human speech into text.
-*   **Reinforcement Learning:** A method of training AI where the model learns by receiving "rewards" for correct actions, allowing it to get better at tasks like web navigation through trial and error.
+- **Alignment:** The process of training and engineering AI models to ensure their actions and outputs conform to human intentions, safety rules, and ethical standards.
+- **Adversarial Auditing (Red-Teaming):** A evaluation method where testers deliberately attempt to trick, bypass, or exploit an AI model's guardrails to uncover vulnerabilities.
+- **Static Evals:** Standardized, fixed test sets used to evaluate an AI model's performance at a specific point in time.
+- **Frontier Intelligence / Frontier Models:** The most advanced, highly capable AI models operating at the cutting edge of reasoning, problem-solving, and task execution.
+- **On-Device / Edge AI:** Running AI software directly on local hardware (e.g., smartphones, laptops, IoT devices) without transmitting data to centralized cloud servers.
+- **Vision-Language Model (VLM):** An AI model capable of processing and analyzing both visual data (images, video) and natural language text simultaneously.
+- **3D Grounding:** An AI capability that allows a system to identify and map the physical, three-dimensional location of objects in space rather than just analyzing flat 2D images.
+- **Sub-1B Model:** An AI model containing fewer than one billion parameters, engineered for high efficiency, fast execution speed, and low memory usage.
+- **Automatic Speech Recognition (ASR):** Technology that converts spoken human voice into written text in real time.
