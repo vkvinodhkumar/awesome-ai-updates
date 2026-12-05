@@ -1,11 +1,9 @@
 # AI Terminology
 
-Last Updated: 2026-12-05 14:29:44
+Last Updated: 2026-12-05 22:22:47
 
-- **Alignment:** The practice of ensuring AI model behavior, outputs, and decisions closely match intended human values, instructions, and safety guidelines.
-- **Static Evals:** Pre-defined, standardized test sets used to benchmark model accuracy, safety, and reasoning across fixed datasets before deployment.
-- **Adversarial Auditing:** Testing AI systems by intentionally feeding them tricky, malicious, or unusual inputs to uncover hidden vulnerabilities or unsafe behaviors.
-- **Physical AI:** Artificial intelligence models explicitly designed to control physical hardware (such as robots, drones, or automated devices) interacting directly with the physical world.
-- **Vision-Language Model (VLM):** An AI architecture capable of processing, understanding, and correlating both images/video and text simultaneously.
-- **3D Grounding:** The ability of a vision AI model to pinpoint objects in a 3D coordinate system rather than just identifying them in a flat 2D picture.
-- **Sub-1B Model:** An artificial intelligence model containing fewer than one billion parameters, designed for high computational efficiency on low-power hardware.
+- **Post-Quantum Cryptography (PQC):** Standardized encryption algorithms designed to resist potential attacks executed by quantum computers or advanced AI-driven decryption techniques.
+- **On-Device / Edge AI:** Running artificial intelligence models locally on physical devices (phones, robots, local servers) rather than querying cloud data centers over the internet.
+- **Vision-Language Model (VLM):** An AI architecture trained to analyze, understand, and correlate information across both visual input (images/video) and natural language text.
+- **Alignment & Static Evals:** *Alignment* refers to steering AI systems to act according to human safety and business requirements. *Static evals* are standardized, non-changing test suites used to measure model capabilities and safety metrics before release.
+- **3D Grounding:** The capability of an AI model to correlate visual features or text descriptions directly to physical objects and exact spatial coordinates in 3D space.
