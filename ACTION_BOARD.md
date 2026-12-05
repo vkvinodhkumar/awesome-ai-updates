@@ -1,8 +1,7 @@
 # AI Action Board
 
-Last Updated: 2026-12-05 04:28:17
+Last Updated: 2026-12-05 14:29:44
 
-1. **Audit Infrastructure for Edge Readiness:** Evaluate workloads (especially mobile, computer vision, and local tooling) to identify candidates for compact models like Qwen 4 or VisionPsy2.
-2. **Review AI Alignment & Safety Benchmarks:** Establish continuous deployment monitoring rather than relying solely on static, pre-deployment evaluations.
-3. **Pilot Custom Developer Workflows:** Test Codex-style developer platforms within internal IT/engineering teams to target multi-fold developer velocity gains.
-4. **Expand Multilingual & Regional Testing:** Require AI vendors and internal teams to test models across all target operational languages, using benchmarks similar to the updated EVA-Bench.
+1. **Audit Global Benchmarks:** Review internal AI models against localized/multilingual evaluation standards prior to multi-region rollouts.
+2. **Evaluate Edge Infrastructure:** Identify candidates within existing product lines for on-device/edge model substitution to cut operational cloud overhead.
+3. **Establish Guardrails for AI Coding:** Implement mandatory static evaluations and security reviews for software developed via automated coding assistants (Codex/agents).

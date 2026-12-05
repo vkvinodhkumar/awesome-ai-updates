@@ -1,13 +1,11 @@
 # AI Terminology
 
-Last Updated: 2026-12-05 04:28:17
+Last Updated: 2026-12-05 14:29:44
 
-* **Codex:** An AI system fine-tuned to understand and generate computer code from natural language prompts.
-* **Alignment:** The field of AI research focused on ensuring AI systems act in ways that match human values, intended goals, and safety guidelines.
-* **Static Evals (Evaluations):** Fixed, standardized test sets used to benchmark an AI model's knowledge or performance at a specific point in time.
-* **Adversarial Auditing (Red Teaming):** Rigorous safety testing where experts intentionally attempt to manipulate or break an AI system to identify security holes and unwanted behaviors.
-* **Edge Computing / On-Device AI:** Running software and AI algorithms directly on local hardware (e.g., phones, robots, laptops) rather than routing processing requests through remote cloud servers.
-* **Physical AI:** Artificial intelligence models tailored specifically to interact with, move within, or control physical systems like robots, drones, and machinery.
-* **Vision-Language Model (VLM):** An AI model trained to simultaneously process, interpret, and connect both text and visual inputs (images, videos).
-* **3D Grounding:** The ability of an AI model to map 2D image inputs into real-world 3D physical coordinates and spatial relationships.
-* **Sub-1B Frontier:** The ongoing effort to build highly capable AI models that contain fewer than one billion parameters, drastically cutting memory and computational requirements.
+- **Alignment:** The practice of ensuring AI model behavior, outputs, and decisions closely match intended human values, instructions, and safety guidelines.
+- **Static Evals:** Pre-defined, standardized test sets used to benchmark model accuracy, safety, and reasoning across fixed datasets before deployment.
+- **Adversarial Auditing:** Testing AI systems by intentionally feeding them tricky, malicious, or unusual inputs to uncover hidden vulnerabilities or unsafe behaviors.
+- **Physical AI:** Artificial intelligence models explicitly designed to control physical hardware (such as robots, drones, or automated devices) interacting directly with the physical world.
+- **Vision-Language Model (VLM):** An AI architecture capable of processing, understanding, and correlating both images/video and text simultaneously.
+- **3D Grounding:** The ability of a vision AI model to pinpoint objects in a 3D coordinate system rather than just identifying them in a flat 2D picture.
+- **Sub-1B Model:** An artificial intelligence model containing fewer than one billion parameters, designed for high computational efficiency on low-power hardware.
