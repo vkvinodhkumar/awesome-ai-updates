@@ -1,9 +1,14 @@
 # AI Terminology
 
-Last Updated: 2026-12-05 22:22:47
+Last Updated: 2026-12-06 04:06:33
 
-- **Post-Quantum Cryptography (PQC):** Standardized encryption algorithms designed to resist potential attacks executed by quantum computers or advanced AI-driven decryption techniques.
-- **On-Device / Edge AI:** Running artificial intelligence models locally on physical devices (phones, robots, local servers) rather than querying cloud data centers over the internet.
-- **Vision-Language Model (VLM):** An AI architecture trained to analyze, understand, and correlate information across both visual input (images/video) and natural language text.
-- **Alignment & Static Evals:** *Alignment* refers to steering AI systems to act according to human safety and business requirements. *Static evals* are standardized, non-changing test suites used to measure model capabilities and safety metrics before release.
-- **3D Grounding:** The capability of an AI model to correlate visual features or text descriptions directly to physical objects and exact spatial coordinates in 3D space.
+* **Post-Quantum Standards (Cryptography):** Encryption algorithms designed to remain secure even against attacks by future quantum computers or extreme AI-driven computing power.
+* **Codex:** An AI model engineered specifically to parse, write, translate, and complete computer code based on natural language prompts.
+* **Alignment:** The field of AI safety dedicated to ensuring an AI system's goals, behaviors, and outputs match human intent, ethical standards, and safety requirements.
+* **Adversarial Auditing (Red-Teaming):** The process of intentionally attacking or probing an AI model with complex, malicious, or unusual inputs to discover safety flaws and failure modes.
+* **Physical AI / Edge Computing:** AI systems designed to control physical hardware (like robots) running computation directly on the local device ("the edge") rather than relying on a cloud server.
+* **On-Device Intelligence:** Capable AI models small enough to execute locally on phones, laptops, or embedded hardware without sending data over the internet.
+* **Vision-Language Model (VLM):** An AI architecture capable of processing and relating information from both images (vision) and text (language) simultaneously.
+* **3D Grounding:** The ability of an AI vision model to identify, locate, and understand objects within physical three-dimensional space, rather than just 2D pixels on a screen.
+* **Sub-1B Parameter Model:** A highly compressed, efficient AI model with fewer than one billion computational weights ("parameters"), optimized for extreme speed and low resource usage.
+* **Benchmark Framework:** A standardized set of tests, datasets, and scoring metrics used to evaluate and compare the performance, accuracy, and safety of different AI models.
