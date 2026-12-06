@@ -1,14 +1,12 @@
 # AI Terminology
 
-Last Updated: 2026-12-06 04:06:33
+Last Updated: 2026-12-06 13:40:50
 
-* **Post-Quantum Standards (Cryptography):** Encryption algorithms designed to remain secure even against attacks by future quantum computers or extreme AI-driven computing power.
-* **Codex:** An AI model engineered specifically to parse, write, translate, and complete computer code based on natural language prompts.
-* **Alignment:** The field of AI safety dedicated to ensuring an AI system's goals, behaviors, and outputs match human intent, ethical standards, and safety requirements.
-* **Adversarial Auditing (Red-Teaming):** The process of intentionally attacking or probing an AI model with complex, malicious, or unusual inputs to discover safety flaws and failure modes.
-* **Physical AI / Edge Computing:** AI systems designed to control physical hardware (like robots) running computation directly on the local device ("the edge") rather than relying on a cloud server.
-* **On-Device Intelligence:** Capable AI models small enough to execute locally on phones, laptops, or embedded hardware without sending data over the internet.
-* **Vision-Language Model (VLM):** An AI architecture capable of processing and relating information from both images (vision) and text (language) simultaneously.
-* **3D Grounding:** The ability of an AI vision model to identify, locate, and understand objects within physical three-dimensional space, rather than just 2D pixels on a screen.
-* **Sub-1B Parameter Model:** A highly compressed, efficient AI model with fewer than one billion computational weights ("parameters"), optimized for extreme speed and low resource usage.
-* **Benchmark Framework:** A standardized set of tests, datasets, and scoring metrics used to evaluate and compare the performance, accuracy, and safety of different AI models.
+- **Post-Quantum Cryptography (PQC):** Cryptographic algorithms specifically designed to secure data against attacks by both classical and future quantum computers.
+- **Edge AI / On-Device AI:** Running machine learning algorithms directly on local physical hardware (like smartphones, sensors, or robots) instead of sending data to a centralized cloud server.
+- **Vision-Language Model (VLM):** An AI model capable of understanding and connecting visual information (images, video) with textual input to perform tasks like image description, visual Q&A, or spatial reasoning.
+- **Sub-1B Parameter Model:** An extremely small, lightweight AI model containing under one billion parameters, engineered to operate fast and efficiently on hardware with low memory and processing power.
+- **Physical AI:** Artificial intelligence designed specifically to interact with, understand, and navigate the physical 3D world, commonly deployed in robotics and autonomous systems.
+- **3D Grounding:** The ability of a vision AI model to accurately identify, locate, and map physical objects within a three-dimensional environment rather than just a flat 2D image.
+- **Adversarial Auditing (Red-Teaming):** Proactively stress-testing an AI model by attempting to break its safety controls, trick it into generating harmful outputs, or discover hidden software bugs before public release.
+- **Model Alignment:** The process of steering an AI system's behaviors, outputs, and goals to match human values, ethical standard guidelines, and intended developer behavior.
