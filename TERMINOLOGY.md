@@ -1,12 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-06 13:40:50
+Last Updated: 2026-12-06 22:00:33
 
-- **Post-Quantum Cryptography (PQC):** Cryptographic algorithms specifically designed to secure data against attacks by both classical and future quantum computers.
-- **Edge AI / On-Device AI:** Running machine learning algorithms directly on local physical hardware (like smartphones, sensors, or robots) instead of sending data to a centralized cloud server.
-- **Vision-Language Model (VLM):** An AI model capable of understanding and connecting visual information (images, video) with textual input to perform tasks like image description, visual Q&A, or spatial reasoning.
-- **Sub-1B Parameter Model:** An extremely small, lightweight AI model containing under one billion parameters, engineered to operate fast and efficiently on hardware with low memory and processing power.
-- **Physical AI:** Artificial intelligence designed specifically to interact with, understand, and navigate the physical 3D world, commonly deployed in robotics and autonomous systems.
-- **3D Grounding:** The ability of a vision AI model to accurately identify, locate, and map physical objects within a three-dimensional environment rather than just a flat 2D image.
-- **Adversarial Auditing (Red-Teaming):** Proactively stress-testing an AI model by attempting to break its safety controls, trick it into generating harmful outputs, or discover hidden software bugs before public release.
-- **Model Alignment:** The process of steering an AI system's behaviors, outputs, and goals to match human values, ethical standard guidelines, and intended developer behavior.
+* **Post-Quantum Cryptography (PQC):** Standard cryptographic algorithms designed to remain secure against decryption attempts by powerful future quantum computers or advanced AI computation.
+* **Physical AI:** Artificial intelligence models designed specifically to interpret, navigate, and physically interact with the real world (e.g., embedded within robotics or autonomous hardware).
+* **Vision-Language Model (VLM):** An AI model capable of processing, connecting, and generating insights from both visual inputs (images/videos) and textual data simultaneously.
+* **Sub-1B Parameter Model:** An AI model designed with fewer than one billion parameters, engineered to operate efficiently on small computers, microchips, or smart devices without needing data center cloud connections.
+* **Spatial Grounding:** The ability of an AI system to understand where objects are located relative to one another in physical or 3D space, rather than just identifying *what* an object is in a 2D image.
+* **Adversarial Auditing (Red Teaming):** A evaluation method where human experts or automated tools deliberately attempt to trick, probe, or breach an AI model's security and alignment controls to discover latent safety vulnerabilities.
