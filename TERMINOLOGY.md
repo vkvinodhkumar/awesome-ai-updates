@@ -1,10 +1,11 @@
 # AI Terminology
 
-Last Updated: 2026-12-06 22:00:33
+Last Updated: 2026-12-07 03:36:20
 
-* **Post-Quantum Cryptography (PQC):** Standard cryptographic algorithms designed to remain secure against decryption attempts by powerful future quantum computers or advanced AI computation.
-* **Physical AI:** Artificial intelligence models designed specifically to interpret, navigate, and physically interact with the real world (e.g., embedded within robotics or autonomous hardware).
-* **Vision-Language Model (VLM):** An AI model capable of processing, connecting, and generating insights from both visual inputs (images/videos) and textual data simultaneously.
-* **Sub-1B Parameter Model:** An AI model designed with fewer than one billion parameters, engineered to operate efficiently on small computers, microchips, or smart devices without needing data center cloud connections.
-* **Spatial Grounding:** The ability of an AI system to understand where objects are located relative to one another in physical or 3D space, rather than just identifying *what* an object is in a 2D image.
-* **Adversarial Auditing (Red Teaming):** A evaluation method where human experts or automated tools deliberately attempt to trick, probe, or breach an AI model's security and alignment controls to discover latent safety vulnerabilities.
+- **Post-Quantum Cryptography:** Advanced encryption algorithms designed to remain secure even against attacks by powerful future quantum computers.
+- **Alignment:** The practice of ensuring AI systems behave consistently with human values, intent, and safety goals.
+- **Adversarial Auditing:** A security testing method where evaluators deliberately try to trick, break, or hack an AI model to discover safety flaws.
+- **Physical AI / Edge AI:** Running AI software directly on local hardware (like phones, sensors, or robots) rather than sending data to remote data centers.
+- **Vision-Language Model (VLM):** An AI model capable of processing, understanding, and connecting information from both text and visual inputs (images or video).
+- **Spatial Grounding (3D Grounding):** The capability of an AI model to connect written or visual concepts to real-world 3D coordinates and physical spaces.
+- **Sub-1B Parameter Model:** Compact AI models with fewer than 1 billion parameters, engineered to run quickly on low-power devices while consuming minimal memory.
