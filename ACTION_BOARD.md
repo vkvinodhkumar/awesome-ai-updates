@@ -1,7 +1,7 @@
 # AI Action Board
 
-Last Updated: 2026-12-09 02:45:35
+Last Updated: 2026-12-09 17:00:49
 
-1. **Audit Security Protocols:** Initiate an immediate inventory of internal encryption standards and align infrastructure roadmaps with NIST Post-Quantum Cryptography guidance.
-2. **Evaluate On-Device Strategy:** Pilot Qwen 4 or similar compact edge models for offline, low-latency, or privacy-sensitive user workflows.
-3. **Integrate AI DevSecOps:** Assess AI-driven code inspection tools (Codex/Daybreak patterns) within CI/CD pipelines to catch vulnerabilities early.
+1. **Audit Security Protocols:** Initiate an enterprise IT security review to map legacy encryption dependencies and plan adoption of post-quantum SSH/NIST-compliant algorithms.
+2. **Standardize Evaluation Frameworks:** Adopt standardized agent evaluation suites like `recall-eval` for any internal multi-step agent deployments.
+3. **Explore Edge & Physics AI:** Assess manufacturing, product design, or supply-chain operations for opportunities to run compact edge models (e.g., Ash) or generative design simulations.

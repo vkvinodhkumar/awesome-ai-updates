@@ -1,12 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-09 02:45:35
+Last Updated: 2026-12-09 17:00:49
 
-- **GPT-6 Astra / GPT-6 Sol:** Next-generation frontier AI model variants developed by OpenAI, optimized for complex search, reasoning, and engineering applications.
-- **Codex:** OpenAI’s specialized model tailored for code writing, software engineering, and vulnerability analysis.
-- **Daybreak:** An engineering platform tool integrated alongside Codex to build, manage, and secure complex software applications.
-- **Post-Quantum Cryptography (PQC):** Cryptographic algorithms designed to withstand attacks carried out by quantum computers and AI-driven decryption methods.
-- **SPECTER3:** A specialized embedding model created to transform scientific papers and technical patent documents into searchable vector formats.
-- **Physical AI:** Machine learning models engineered specifically to control physical systems like robots, drones, and edge machinery.
-- **Harness Adapters:** Standardization tools that streamline parameter-efficient fine-tuning (PEFT) and standardized evaluation across different machine learning frameworks.
-- **On-Device AI:** AI models optimized to run locally on consumer devices or edge hardware without sending data back to a centralized cloud server.
+- **Post-Quantum Cryptography (PQC):** Cryptographic algorithms designed to be secure against attacks by both standard and quantum computers.
+- **Physical AI:** AI systems tailored to interact directly with the physical world, including robotics, spatial computing, and physical engineering simulations.
+- **Agentic Memory:** The architecture used by autonomous AI agents to store, update, and retrieve facts, context, and past actions across long multi-step tasks.
+- **recall-eval:** An evaluation benchmark designed to measure an AI agent’s precision in retrieving relevant information from its stored memory.
+- **SPECTER3:** A specialized embedding model designed to convert scientific research articles and technical patent data into dense vector representations for precise search.
+- **Daybreak & Codex:** Specialized models/frameworks developed for automated software development, infrastructure management, and cyber defense automation.
