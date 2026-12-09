@@ -1,11 +1,12 @@
 # AI Terminology
 
-Last Updated: 2026-12-08 16:52:21
+Last Updated: 2026-12-09 02:45:35
 
-- **Post-Quantum Cryptography (PQC):** Cryptographic algorithms designed to secure data against potential decryption attacks from future quantum computers.
-- **Codex:** An AI system specialized in understanding and generating computer programming code from natural language prompts.
-- **AI Alignment:** The practice of ensuring AI systems consistently behave according to human intent, ethical guidelines, and safety goals.
-- **Adversarial Auditing:** A safety testing method where systems are intentionally challenged with complex, hostile, or unexpected inputs to uncover hidden failures or security risks.
-- **Physical AI / Edge AI:** AI systems tailored to run directly on hardware embedded in the real world (like robots or mobile devices) rather than on distant cloud servers.
-- **Vision-Language Model (VLM):** An AI model capable of processing and linking both visual input (images, videos) and text language commands simultaneously.
-- **Spatial Grounding:** The capability of an AI model to identify, locate, and map objects within a physical or 3D environment relative to space.
+- **GPT-6 Astra / GPT-6 Sol:** Next-generation frontier AI model variants developed by OpenAI, optimized for complex search, reasoning, and engineering applications.
+- **Codex:** OpenAI’s specialized model tailored for code writing, software engineering, and vulnerability analysis.
+- **Daybreak:** An engineering platform tool integrated alongside Codex to build, manage, and secure complex software applications.
+- **Post-Quantum Cryptography (PQC):** Cryptographic algorithms designed to withstand attacks carried out by quantum computers and AI-driven decryption methods.
+- **SPECTER3:** A specialized embedding model created to transform scientific papers and technical patent documents into searchable vector formats.
+- **Physical AI:** Machine learning models engineered specifically to control physical systems like robots, drones, and edge machinery.
+- **Harness Adapters:** Standardization tools that streamline parameter-efficient fine-tuning (PEFT) and standardized evaluation across different machine learning frameworks.
+- **On-Device AI:** AI models optimized to run locally on consumer devices or edge hardware without sending data back to a centralized cloud server.
