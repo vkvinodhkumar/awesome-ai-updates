@@ -1,8 +1,7 @@
 # AI Action Board
 
-Last Updated: 2026-12-10 06:57:19
+Last Updated: 2026-12-11 00:20:53
 
-1. **Audit Infrastructure & ESG Metrics:** Establish internal baseline tracking for cloud token usage and associated environmental impact.
-2. **Standardize Agent Benchmarking:** Mandate memory evaluation suites like `recall-eval` prior to deploying autonomous background agents into production workflows.
-3. **Initiate Post-Quantum Migration:** Review SSH and connection security across developer infrastructure to implement post-quantum cryptographic standards.
-4. **Pilot SLMs for Local Workloads:** Evaluate specialized small language models on local workstation hardware to reduce reliance on expensive third-party APIs.
+1. **Compliance Review:** Conduct an audit of enterprise user-data handling policies against new regional privacy standards in Asia-Pacific and EU territories.
+2. **Infrastructure Diversification:** Explore TPU and edge-processing alternatives for domain-specific inference workloads to lower operating costs.
+3. **Safety Protocol Upgrades:** Integrate real-time intervention and threat-mitigation logic into customer-facing agent architectures.
