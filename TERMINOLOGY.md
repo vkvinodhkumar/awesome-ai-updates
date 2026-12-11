@@ -1,10 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-11 00:20:53
+Last Updated: 2026-12-11 16:32:08
 
-- **Cryo-EM (Cryogenic Electron Microscopy):** An advanced imaging technique that freezes biological samples to visualize 3D molecular structures at atomic resolution.
-- **TPU (Tensor Processing Unit):** A proprietary custom microchip developed by Google specifically engineered to accelerate deep learning training and inference.
-- **Open Models / Open Weights:** AI models whose internal parameters (weights) and software architecture are made publicly accessible for modification, research, and deployment.
-- **ASR (Automatic Speech Recognition):** Technology that converts spoken human language into written text.
-- **TTS (Text-to-Speech):** Software that synthesizes written digital text into natural-sounding spoken audio.
-- **Edge AI:** Running artificial intelligence algorithms locally on hardware devices (such as smartphones) without transmitting data to a central cloud server.
+- **Cryo-EM (Cryogenic Electron Microscopy):** An advanced imaging technique that freezes biomolecules to capture high-resolution 3D images of their structural configurations.
+- **Swarm Architecture:** An AI design pattern where multiple autonomous models (agents) communicate and collaborate with each other to solve complex problems collectively.
+- **TPU (Tensor Processing Unit):** A proprietary hardware accelerator developed by Google specifically engineered to speed up machine learning workloads.
+- **Petabyte-Scale Streaming:** The ability to continuously transfer vast amounts of data (millions of gigabytes) between storage systems in real time without local storage bottlenecks.
+- **OLMo (Open Language Model):** An ongoing open-source initiative by the Allen Institute for AI designed to provide fully open training data, code, and weights to the public research community.
+- **Edge AI:** Deploying and running AI models directly on local hardware devices (such as smartphones or microcontrollers) rather than relying on remote cloud data centers.
