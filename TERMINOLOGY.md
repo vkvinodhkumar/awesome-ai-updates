@@ -1,10 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-11 16:32:08
+Last Updated: 2026-12-12 08:50:14
 
-- **Cryo-EM (Cryogenic Electron Microscopy):** An advanced imaging technique that freezes biomolecules to capture high-resolution 3D images of their structural configurations.
-- **Swarm Architecture:** An AI design pattern where multiple autonomous models (agents) communicate and collaborate with each other to solve complex problems collectively.
-- **TPU (Tensor Processing Unit):** A proprietary hardware accelerator developed by Google specifically engineered to speed up machine learning workloads.
-- **Petabyte-Scale Streaming:** The ability to continuously transfer vast amounts of data (millions of gigabytes) between storage systems in real time without local storage bottlenecks.
-- **OLMo (Open Language Model):** An ongoing open-source initiative by the Allen Institute for AI designed to provide fully open training data, code, and weights to the public research community.
-- **Edge AI:** Deploying and running AI models directly on local hardware devices (such as smartphones or microcontrollers) rather than relying on remote cloud data centers.
+- **Flagship Model:** A platform provider’s largest, most capable general-purpose AI model trained for complex enterprise workloads.
+- **Multi-Agent Swarm:** An architecture where multiple distinct AI agents communicate and collaborate to solve multi-step problems autonomously.
+- **TPU (Tensor Processing Unit):** Custom application-specific integrated circuits (ASICs) developed by Google designed specifically to accelerate neural network training and inference.
+- **Automatic Speech Recognition (ASR):** Algorithmic systems that convert spoken auditory language into written textual transcriptions.
+- **Edge Deployment:** Running computational models directly on local physical hardware (such as mobile phones) rather than relying on centralized cloud data centers.
+- **Petabyte-Scale Streaming:** Technologies capable of rapidly transferring millions of gigabytes of data between storage locations continuously without local disk bottlenecks.
