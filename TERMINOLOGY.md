@@ -1,10 +1,9 @@
 # AI Terminology
 
-Last Updated: 2026-12-12 08:50:14
+Last Updated: 2026-12-13 01:18:27
 
-- **Flagship Model:** A platform provider’s largest, most capable general-purpose AI model trained for complex enterprise workloads.
-- **Multi-Agent Swarm:** An architecture where multiple distinct AI agents communicate and collaborate to solve multi-step problems autonomously.
-- **TPU (Tensor Processing Unit):** Custom application-specific integrated circuits (ASICs) developed by Google designed specifically to accelerate neural network training and inference.
-- **Automatic Speech Recognition (ASR):** Algorithmic systems that convert spoken auditory language into written textual transcriptions.
-- **Edge Deployment:** Running computational models directly on local physical hardware (such as mobile phones) rather than relying on centralized cloud data centers.
-- **Petabyte-Scale Streaming:** Technologies capable of rapidly transferring millions of gigabytes of data between storage locations continuously without local disk bottlenecks.
+- **GPT-6.3 Astra / GPT-6 Cyber:** Specialized model releases built on OpenAI's next-generation architecture; *Astra* is engineered for complex general reasoning, while *Cyber* is optimized for security and code vulnerability discovery.
+- **AI Swarm:** An architecture where multiple autonomous AI agents work together, sharing information through communication protocols (like messageboards) to solve complex tasks collectively.
+- **Petabyte-Scale Data Streaming:** High-performance systems capable of transferring millions of gigabytes (petabytes) of training data continuously between storage locations without interrupting computation.
+- **TPU (Tensor Processing Unit):** A custom computer chip designed specifically by Google to accelerate machine learning workloads, serving as an alternative to traditional GPUs (Graphics Processing Units).
+- **Automatic Speech Recognition (ASR):** Technology that converts spoken human audio into written text in real time across multiple languages.
