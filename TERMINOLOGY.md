@@ -1,10 +1,9 @@
 # AI Terminology
 
-Last Updated: 2026-12-13 16:11:21
+Last Updated: 2026-12-14 06:36:29
 
-- **GPT-6.3 Astra / GPT-6 Cyber:** Specialized flagship and domain-optimized model variants designed for complex computational tasks and cybersecurity auditing, respectively.
-- **Agent Swarm:** A setup where multiple smaller AI programs (agents) work together and communicate with one another to solve a complex task, rather than relying on single, large AI models.
-- **Petabyte (PB):** A unit of digital information storage equal to 1,000 terabytes or 1 million gigabytes.
-- **Tensor Processing Unit (TPU):** A custom computer chip designed specifically by Google to accelerate machine learning workloads.
-- **OLMo:** An open-source language model developed by the Allen Institute for AI, designed to provide full transparency into its training code, weights, and data.
-- **Nemotron:** A family of custom generative AI language models developed by NVIDIA.
+- **GPT-6.3 Astra / GPT-6 Cyber**: OpenAI's flagship frontier model built for complex technical work (Astra) and a domain-specific variant optimized for cybersecurity analysis and software auditing (Cyber).
+- **Agent Swarms**: Networks of multiple AI models (agents) working collaboratively to solve complex problems by sharing message boards, task lists, and data outputs.
+- **Petabyte-Scale Data Streaming**: Methods designed to move or read millions of gigabytes (petabytes) of data continuously over networks without forcing complete local downloads.
+- **Tensor Processing Units (TPUs)**: Custom-designed hardware accelerator chips created by Google specifically to train and deploy deep learning models faster and more efficiently than standard processors.
+- **Edge-to-GPU Deployment**: The design capability of an AI model allowing it to run directly on consumer devices (smartphones, laptops) as well as heavy enterprise servers (GPUs) without requiring separate model architectures.
