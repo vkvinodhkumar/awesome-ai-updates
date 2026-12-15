@@ -1,9 +1,9 @@
 # AI Terminology
 
-Last Updated: 2026-12-14 06:36:29
+Last Updated: 2026-12-15 03:48:37
 
-- **GPT-6.3 Astra / GPT-6 Cyber**: OpenAI's flagship frontier model built for complex technical work (Astra) and a domain-specific variant optimized for cybersecurity analysis and software auditing (Cyber).
-- **Agent Swarms**: Networks of multiple AI models (agents) working collaboratively to solve complex problems by sharing message boards, task lists, and data outputs.
-- **Petabyte-Scale Data Streaming**: Methods designed to move or read millions of gigabytes (petabytes) of data continuously over networks without forcing complete local downloads.
-- **Tensor Processing Units (TPUs)**: Custom-designed hardware accelerator chips created by Google specifically to train and deploy deep learning models faster and more efficiently than standard processors.
-- **Edge-to-GPU Deployment**: The design capability of an AI model allowing it to run directly on consumer devices (smartphones, laptops) as well as heavy enterprise servers (GPUs) without requiring separate model architectures.
+- **Desktop Agent:** An AI system capable of viewing a user's computer screen and directly executing mouse and keyboard actions to perform software tasks.
+- **Recursive Self-Improvement:** A hypothetical process where an AI continually rewrites and optimizes its own source code or training architecture, leading to rapid, autonomous intelligence scaling.
+- **Programmatic Inference:** A technique where an AI model translates a task into code, executes that code, and verifies the output internally before returning a final answer to the user.
+- **Multi-Agent Swarm:** A system architecture where multiple distinct AI models communicate and divide tasks dynamically to solve complex, multi-step problems together.
+- **Tensor Processing Unit (TPU):** Custom application-specific integrated circuits (ASICs) developed by Google designed specifically to accelerate machine learning workloads as an alternative to graphics processors (GPUs).
