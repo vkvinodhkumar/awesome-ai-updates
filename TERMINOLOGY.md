@@ -1,9 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-15 03:48:37
+Last Updated: 2026-12-16 00:31:22
 
-- **Desktop Agent:** An AI system capable of viewing a user's computer screen and directly executing mouse and keyboard actions to perform software tasks.
-- **Recursive Self-Improvement:** A hypothetical process where an AI continually rewrites and optimizes its own source code or training architecture, leading to rapid, autonomous intelligence scaling.
-- **Programmatic Inference:** A technique where an AI model translates a task into code, executes that code, and verifies the output internally before returning a final answer to the user.
-- **Multi-Agent Swarm:** A system architecture where multiple distinct AI models communicate and divide tasks dynamically to solve complex, multi-step problems together.
-- **Tensor Processing Unit (TPU):** Custom application-specific integrated circuits (ASICs) developed by Google designed specifically to accelerate machine learning workloads as an alternative to graphics processors (GPUs).
+- **Agentic Enterprise:** An organization that systematically integrates autonomous AI software agents into core operational and business workflows to execute multi-step tasks.
+- **Dynamic Weird Machine Programming:** A method of exploiting software vulnerabilities by manipulating existing memory states and code fragments into an unintended, ad-hoc execution state ("weird machine") during runtime.
+- **Tabular In-Context Learning:** The ability of an AI model to analyze, understand, and predict patterns directly within structured rows and columns (tables) without requiring dedicated fine-tuning or custom training.
+- **Sim2Real (Simulation to Real-World Transfer):** A machine learning strategy where an AI agent or robot is trained entirely inside a virtual computer simulation before being deployed onto physical hardware in the real world.
+- **Client-Side / On-Device Generation:** Running generative AI models directly on the user's personal hardware (such as a phone, laptop, or web browser) rather than relying on remote cloud servers.
+- **Codex SDK / GPT-6 Cyber / GPT-6.1 Sol:** Specialized software development tools and domain-tuned AI model variants designed for code synthesis, security research, and task-specific engineering applications.
