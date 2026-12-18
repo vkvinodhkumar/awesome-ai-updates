@@ -1,17 +1,11 @@
 # AI Terminology
 
-Last Updated: 2026-12-17 21:24:05
+Last Updated: 2026-12-18 01:32:56
 
-- **Codex:** An AI system specialized in understanding and generating programming code to automate software development tasks.
-- **OpenAI API:** A developer interface allowing external applications to connect directly to OpenAI's underlying language and vision models.
-- **Daybreak:** A security tool designed to analyze, prioritize, and streamline software application security reviews.
-- **Superintelligent AI:** Advanced AI systems that hypothetical concepts suggest could surpass human intellectual capabilities across broad domains.
-- **vLLM:** An open-source, high-throughput engine designed to efficiently serve large language and multimodal models.
-- **Molmo 3:** An open multimodal AI model family built for processing visual and textual data.
-- **Segmentation:** A computer vision technique that divides an image into visual regions or objects for detailed analysis.
-- **Text-Free Pointing:** A mechanism allowing visual AI models to reference spatial points or regions in an image without relying on text descriptions.
-- **Frontier Models:** State-of-the-art, highly capable large-scale AI models at the forefront of technical performance.
-- **Granite Switch:** An IBM technology designed to augment, manage, or route tasks between different AI models.
-- **Self-Distillation:** A machine learning technique where a model acts as its own teacher, refining its knowledge into a more efficient structure without external model supervision.
-- **SmolSwarm:** A system architecture where multiple small, distilled AI models collaborate to solve complex tasks.
-- **AI Evaluation Ecosystem:** The combined frameworks, benchmarks, datasets, and platforms used to test and verify AI model performance, safety, and reliability.
+- **Dynamic Weird Machine Programming:** An exploit discovery method where an attacker (or AI model) repurposes existing executable code sequences within a target program to force it into unintended operating states.
+- **GPT-6 Cyber:** A specialized, domain-tuned iteration of advanced foundation models specifically configured for cybersecurity research and vulnerability analysis.
+- **Model Handoff:** The process where one AI model evaluates a task and explicitly transfers operational control, context, and state parameters to another model optimized for the next step.
+- **Self-Distillation:** A machine learning technique where a model acts as its own teacher, generating training data or structured feedback to train smaller, lightweight versions of itself.
+- **Granite Switch / Model Routing:** An intermediate software layer that analyzes an incoming request and routes it to the most cost-effective AI model based on query complexity.
+- **Text-Free Pointing & Segmentation:** A vision-language capability that allows an AI model to identify and isolate specific pixel regions or coordinates in an image without relying on textual descriptors.
+- **vLLM:** An open-source library designed to optimize Large Language Model inference speed and memory utilization during serving.
