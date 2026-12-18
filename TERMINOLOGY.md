@@ -1,10 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-18 08:29:00
+Last Updated: 2026-12-18 15:52:53
 
-* **Automatic Speech Recognition (ASR):** Software technology that translates spoken human language into written text.
-* **Model Routing / Switch Model:** A design pattern that acts as a traffic controller, directing incoming queries to either small, fast models or large, complex models based on task difficulty.
-* **vLLM:** An open-source, high-throughput inference engine designed for efficient serving of Large Language Models.
-* **Self-Distillation:** A machine learning technique where a model learns directly from its own generated outputs or structured interactions to improve efficiency without relying on a larger teacher model.
-* **Spatial Segmentation & Pointing:** Capabilities in vision-language models that allow them to identify, isolate, and pinpoint specific coordinates or objects within an image.
-* **Daybreak:** An AI security framework designed to automate the review, context analysis, and prioritization of software vulnerability alerts.
+*   **ASR (Automatic Speech Recognition):** Technology that converts spoken human speech into machine-readable text format.
+*   **LoRA (Low-Rank Adaptation):** A parameter-efficient fine-tuning technique that updates a small subset of model weights, reducing memory demands during training and deployment.
+*   **vLLM:** An open-source library engineered for fast and memory-efficient Large Language Model (LLM) serving and inference.
+*   **Model Routing (Switching):** An architectural mechanism that evaluates query complexity to direct tasks to the most cost-effective and appropriate AI model.
+*   **Agentic Coding:** Software development methodologies where autonomous AI systems write, test, debug, and execute code with minimal human intervention.
+*   **Segmentation (Computer Vision):** The process of partitioning a digital image into multiple spatial regions or pixel sets to isolate specific objects.

@@ -1,7 +1,7 @@
 # AI Action Board
 
-Last Updated: 2026-12-18 08:29:00
+Last Updated: 2026-12-18 15:52:53
 
-1. **Initiate an AI Routing Audit:** Evaluate current LLM API spending to identify routine workloads suitable for redirection via model-switching architectures.
-2. **Review SecOps Integrations:** Conduct sandboxed validation of automated security triage tools (e.g., Daybreak-style agents) before allowing direct alert prioritization in production environments.
-3. **Formalize Human-in-the-Loop Policies:** Establish clear operational boundaries identifying tasks where human judgment is strictly mandated for compliance and liability reasons.
+1.  **Audit Inference Costs:** Evaluate high-volume AI workflows to determine if dynamic routing (e.g., Granite Switch pattern) can offload routine queries from frontier models.
+2.  **Define Human-in-the-Loop Guardrails:** Establish clear policies identifying high-stakes operational decisions that require mandatory human judgment versus fully automated routines.
+3.  **Pilot Security Alert Triage:** Test domain-specific AI models within DevSecOps channels to reduce engineer alert fatigue while tracking precision metrics.
