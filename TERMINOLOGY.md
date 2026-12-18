@@ -1,10 +1,11 @@
 # AI Terminology
 
-Last Updated: 2026-12-18 15:52:53
+Last Updated: 2026-12-18 20:39:55
 
-*   **ASR (Automatic Speech Recognition):** Technology that converts spoken human speech into machine-readable text format.
-*   **LoRA (Low-Rank Adaptation):** A parameter-efficient fine-tuning technique that updates a small subset of model weights, reducing memory demands during training and deployment.
-*   **vLLM:** An open-source library engineered for fast and memory-efficient Large Language Model (LLM) serving and inference.
-*   **Model Routing (Switching):** An architectural mechanism that evaluates query complexity to direct tasks to the most cost-effective and appropriate AI model.
-*   **Agentic Coding:** Software development methodologies where autonomous AI systems write, test, debug, and execute code with minimal human intervention.
-*   **Segmentation (Computer Vision):** The process of partitioning a digital image into multiple spatial regions or pixel sets to isolate specific objects.
+- **Full-Duplex Video:** A communication method enabling simultaneous, bi-directional transmission of video and voice data in real time without requiring turns.
+- **Intelligent UI (Generative UI):** User interfaces that are dynamically generated, rendered, and updated by an AI based on user context rather than relying on pre-coded templates.
+- **LoRA (Low-Rank Adaptation):** A fine-tuning technique that freezes the main parameters of a large model and trains small, specialized weight matrices, significantly reducing computational requirements.
+- **Automatic Speech Recognition (ASR):** AI system designed to convert spoken audio into written text.
+- **vLLM:** An open-source, high-throughput LLM serving library optimized for efficient GPU memory usage and fast model inference.
+- **Model Routing (Granite Switch):** A mechanism that acts as a traffic controller, inspecting incoming prompts and assigning them to the most cost-effective and capable model available.
+- **Segmentation:** A computer vision technique that divides an image into distinct regions or pixel sets to isolate specific objects or visual components.
