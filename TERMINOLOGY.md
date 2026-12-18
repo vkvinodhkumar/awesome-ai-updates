@@ -1,11 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-18 01:32:56
+Last Updated: 2026-12-18 08:29:00
 
-- **Dynamic Weird Machine Programming:** An exploit discovery method where an attacker (or AI model) repurposes existing executable code sequences within a target program to force it into unintended operating states.
-- **GPT-6 Cyber:** A specialized, domain-tuned iteration of advanced foundation models specifically configured for cybersecurity research and vulnerability analysis.
-- **Model Handoff:** The process where one AI model evaluates a task and explicitly transfers operational control, context, and state parameters to another model optimized for the next step.
-- **Self-Distillation:** A machine learning technique where a model acts as its own teacher, generating training data or structured feedback to train smaller, lightweight versions of itself.
-- **Granite Switch / Model Routing:** An intermediate software layer that analyzes an incoming request and routes it to the most cost-effective AI model based on query complexity.
-- **Text-Free Pointing & Segmentation:** A vision-language capability that allows an AI model to identify and isolate specific pixel regions or coordinates in an image without relying on textual descriptors.
-- **vLLM:** An open-source library designed to optimize Large Language Model inference speed and memory utilization during serving.
+* **Automatic Speech Recognition (ASR):** Software technology that translates spoken human language into written text.
+* **Model Routing / Switch Model:** A design pattern that acts as a traffic controller, directing incoming queries to either small, fast models or large, complex models based on task difficulty.
+* **vLLM:** An open-source, high-throughput inference engine designed for efficient serving of Large Language Models.
+* **Self-Distillation:** A machine learning technique where a model learns directly from its own generated outputs or structured interactions to improve efficiency without relying on a larger teacher model.
+* **Spatial Segmentation & Pointing:** Capabilities in vision-language models that allow them to identify, isolate, and pinpoint specific coordinates or objects within an image.
+* **Daybreak:** An AI security framework designed to automate the review, context analysis, and prioritization of software vulnerability alerts.
