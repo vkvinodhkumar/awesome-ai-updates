@@ -1,10 +1,16 @@
 # AI Terminology
 
-Last Updated: 2026-12-19 00:41:39
+Last Updated: 2026-12-19 06:30:12
 
-- **Full-Duplex:** A communication system that allows two-way simultaneous data transfer, letting an AI see and listen continuously while speaking without waiting for the user to finish speaking.
-- **Agent-Mediated Research:** Software systems where AI agents autonomously design, run, and modify experiments while humans serve as high-level supervisors.
-- **Generative UI / Dynamic UI:** User interface elements (buttons, forms, charts) generated contextually by an AI model and rendered natively on a device in real time.
-- **LoRA Adapter (Low-Rank Adaptation):** A small, efficient add-on to a large pre-trained model that allows quick customization for specific tasks without re-training the original base model.
-- **Model Switcher / Router:** Middleware software that reads an incoming task and routes it to the most cost-effective AI model suitable for that specific task complexity.
-- **Segmentation & Pointing (Visual):** A computer vision capability that enables an AI model to highlight, outline, or pinpoint exact pixel regions or objects in an image or video stream.
+- **Codex:** An AI system specialized in software development, coding tasks, and automated experiment design.
+- **Intelligent UI:** An architectural pattern in ChatGPT that compiles and renders interactive graphical user interfaces on the client side based on model responses.
+- **Full-Duplex Video:** A communication mode where an AI system continuously ingests visual feeds while simultaneously listening and speaking in real time without pausing for inputs.
+- **Tokens / Token Use:** Basic units of data (characters or words) processed by AI models; lower token use equates to cheaper and faster processing.
+- **GPT-5.6 / GPT-6:** Subsequent generations of AI models following GPT-5.5, engineered for lower latency, increased token efficiency, and higher accuracy in user-adopted recommendations.
+- **ASR (Automatic Speech Recognition):** Technology that transcribes spoken language into written text.
+- **Nemotron 3.5 Transcribe:** NVIDIA's speech recognition model tuned for audio transcription tasks.
+- **LoRA (Low-Rank Adaptation) Adapter:** A lightweight adapter mechanism used to efficiently fine-tune or adapt large language models for specific tasks without retraining the entire base model.
+- **Agentic Coding:** The use of AI systems operating autonomously to write code, execute tasks, and make reasoning decisions.
+- **vLLM:** An open-source library and engine used for high-performance AI model serving and inference execution.
+- **Molmo 3:** A multimodal AI model capable of visual processing, including segmentation and text-free pointing.
+- **Granite Switch 4.1.2:** IBM's technology framework designed to switch, route, or augment capabilities alongside frontier AI models.
