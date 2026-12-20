@@ -1,10 +1,11 @@
 # AI Terminology
 
-Last Updated: 2026-12-19 13:23:43
+Last Updated: 2026-12-20 00:36:56
 
-* **Full-Duplex Video:** A communication system where visual data streaming and bi-directional audio transmission occur simultaneously in real time without waiting for turn-taking.
-* **Intelligent UI:** An interface framework that dynamically generates visual, interactive user interface components compiled directly from an AI model's structured responses.
-* **Model Routing (Switching):** An architectural design pattern where an auxiliary model analyzes an input query and directs it to the most efficient model suited for that task.
-* **LoRA (Low-Rank Adaptation):** A fine-tuning technique that freezes original model weights and trains small, light weight parameter matrices, drastically reducing compute requirements.
-* **Visual Segmentation & Pointing:** The ability of a vision-language model to isolate specific visual regions within an image and identify pixel coordinates without relying on text descriptions.
-* **vLLM:** An open-source high-throughput LLM serving library optimized for efficient memory management during model inference.
+- **Full-Duplex**: A communication system where both parties can transmit and receive data simultaneously without taking turns (e.g., listening and speaking at the same time).
+- **LoRA (Low-Rank Adaptation)**: An efficient fine-tuning technique that modifies a tiny fraction of a model's parameters, reducing the computational memory needed to train specialized AI models.
+- **ASR (Automatic Speech Recognition)**: Technology that converts spoken human speech into written text.
+- **Model Routing / Switching**: An orchestration layer that evaluates an incoming request and routes it to either a fast/inexpensive model or a large/powerful model based on task complexity.
+- **vLLM**: An open-source, high-throughput memory-efficient inference engine used to serve large language and visual models.
+- **Visual Segmentation and Pointing**: The ability of an AI visual model to identify exact coordinates or pixel outlines of objects within an image or video feed.
+- **Agent-Mediated Research**: Workflows where autonomous software agents plan, run, and evaluate complex processes with minimal step-by-step human intervention.
