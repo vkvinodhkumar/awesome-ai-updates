@@ -1,12 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-20 15:18:55
+Last Updated: 2026-12-20 20:10:00
 
-- **Agent-Mediated AI Research:** Research activities conducted with the assistance of autonomous AI agents (such as Codex) that make decisions like designing experiments.
-- **Intelligent UI:** An advanced ChatGPT user interface built using dedicated response formats, server-side compilers, client runtimes, and native renderers.
-- **Full-Duplex Video:** A communication mode where an AI system can continuously process video input in real time while simultaneously listening and responding.
-- **Tokens:** The basic units of text or code processed by AI models; using fewer tokens reduces computational resources.
-- **Automatic Speech Recognition (ASR):** Technology used to transcribe spoken language (such as Arabic) into written text.
-- **LoRA Adapter (Low-Rank Adaptation):** A specialized component used to adapt large models efficiently for specific tasks like agentic coding.
-- **vLLM:** An open-source model serving framework modified here to support segmentation and text-free pointing for Molmo 3.
-- **Granite Switch:** A technology component developed by IBM used to augment frontier AI models.
+*   **Full-duplex:** The ability for the AI to listen, "see," and speak/act simultaneously without waiting for a turn, mimicking natural human conversation.
+*   **LoRA (Low-Rank Adaptation):** A technique to fine-tune a model using very few extra parameters, making it faster and cheaper to adapt to specific tasks.
+*   **vLLM:** An open-source library designed to make serving large language models much faster and more memory-efficient.
+*   **Intelligent UI:** A user interface that adapts based on the context of the AI’s response, rather than just showing raw text.
+*   **Segmentation:** The process of dividing a digital image into distinct parts to help the AI identify specific objects or areas.
+*   **ASR (Automatic Speech Recognition):** The technology that enables machines to recognize and transcribe spoken language into text.

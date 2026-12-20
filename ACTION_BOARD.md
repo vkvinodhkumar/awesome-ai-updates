@@ -1,25 +1,20 @@
 # AI Action Board
 
-Last Updated: 2026-12-20 15:18:55
+Last Updated: 2026-12-20 20:10:00
 
-- Audit current software engineering AI deployments to evaluate performance benefits from GPT-5.6 and GPT-6.
-- Implement explicit oversight tracking protocols for internal workflows where AI agents act autonomously.
-- Assess potential API integration of GPT-Live-1.2 for use cases requiring simultaneous visual observation and real-time dialogue.
+1.  **Pilot Agentic Workflows:** Identify internal repetitive administrative or coding tasks for AI agent automation.
+2.  **Audit Oversight Protocols:** Review how human team members are monitoring current AI implementations to ensure safety and accuracy.
+3.  **Evaluate Modular Architecture:** Consider implementing "switching" models to reduce reliance on single, expensive API providers.
 
 ## Technology Trends
-
-- **Real-Time Full-Duplex Multimodality:** A shift toward models (like GPT-Live-1.2) capable of processing live visual inputs concurrently with interactive listening and speaking.
-- **Increased Model Efficiency & Utility:** Development trends targeting reduced compute/token consumption alongside higher user compliance with model outputs (evidenced by GPT-5.6 token reductions and GPT-6 user action metrics).
-- **Specialized Native UI Systems for AI:** Moving beyond plain text generation to full user-interface generation through server compilers, client runtimes, and platform-native rendering engines.
-- **Agent Oversight Measurement:** Formalizing metrics to quantify human oversight and decision detection within autonomous, agent-driven research environments.
+*   **Agentic Specialization:** Moving from "ask-and-answer" to agents that execute multi-step research and development tasks.
+*   **Efficiency at Scale:** The industry is hyper-focused on reducing the "token-to-value" ratio—getting more intelligence out of smaller, faster compute chunks.
+*   **Spatial Intelligence:** AI is increasingly capable of not just reading text, but understanding and interacting with specific visual coordinates (pointing, segmenting).
 
 ## Terminology
-
-- **Agent-Mediated AI Research:** Research activities conducted with the assistance of autonomous AI agents (such as Codex) that make decisions like designing experiments.
-- **Intelligent UI:** An advanced ChatGPT user interface built using dedicated response formats, server-side compilers, client runtimes, and native renderers.
-- **Full-Duplex Video:** A communication mode where an AI system can continuously process video input in real time while simultaneously listening and responding.
-- **Tokens:** The basic units of text or code processed by AI models; using fewer tokens reduces computational resources.
-- **Automatic Speech Recognition (ASR):** Technology used to transcribe spoken language (such as Arabic) into written text.
-- **LoRA Adapter (Low-Rank Adaptation):** A specialized component used to adapt large models efficiently for specific tasks like agentic coding.
-- **vLLM:** An open-source model serving framework modified here to support segmentation and text-free pointing for Molmo 3.
-- **Granite Switch:** A technology component developed by IBM used to augment frontier AI models.
+*   **Full-duplex:** The ability for the AI to listen, "see," and speak/act simultaneously without waiting for a turn, mimicking natural human conversation.
+*   **LoRA (Low-Rank Adaptation):** A technique to fine-tune a model using very few extra parameters, making it faster and cheaper to adapt to specific tasks.
+*   **vLLM:** An open-source library designed to make serving large language models much faster and more memory-efficient.
+*   **Intelligent UI:** A user interface that adapts based on the context of the AI’s response, rather than just showing raw text.
+*   **Segmentation:** The process of dividing a digital image into distinct parts to help the AI identify specific objects or areas.
+*   **ASR (Automatic Speech Recognition):** The technology that enables machines to recognize and transcribe spoken language into text.
