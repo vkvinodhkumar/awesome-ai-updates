@@ -1,10 +1,11 @@
 # AI Terminology
 
-Last Updated: 2026-12-20 02:00:49
+Last Updated: 2026-12-20 08:22:53
 
-- **Full-Duplex Video**: A communications model enabling an AI system to process incoming video feeds and speech simultaneously while transmitting real-time responses without needing to stop or pause.
-- **Intelligent UI**: A system where user interface layouts, buttons, and components are dynamically synthesized by an AI engine based on user intent rather than pre-programmed screens.
-- **LoRA (Low-Rank Adaptation)**: A fine-tuning technique that freezes original model weights and trains a small, light set of parameters, enabling specialized capabilities with low computational cost.
-- **ASR (Automatic Speech Recognition)**: Systems designed to transcribe spoken audio into text.
-- **Model Switch / Router**: An intermediary software layer that evaluates incoming requests and directs them to the most efficient model based on query complexity.
-- **vLLM**: An open-source, high-throughput model inference library optimized for fast memory management and efficient LLM serving.
+* **Full-Duplex:** A communication system that allows simultaneous bi-directional data transmission (e.g., an AI listening and speaking at the exact same time without waiting for a turn).
+* **LoRA (Low-Rank Adaptation):** A fine-tuning technique that freezes base model weights and trains a small set of additive parameters, drastically reducing the memory and compute needed to customize an AI model.
+* **Model Router / Switch:** An auxiliary model or algorithm that analyzes an input request and routes it to the most cost-effective AI model capable of answering it correctly.
+* **ASR (Automatic Speech Recognition):** Technology that converts spoken audio into written text.
+* **Intelligent UI / Dynamic Native Rendering:** Software architecture where an AI dynamically outputs structured visual interface elements (like buttons, forms, or charts) rendered natively by the host app rather than plain text.
+* **Agent-Mediated AI:** AI systems designed to autonomously plan, select tools, and execute multi-step tasks with minimal continuous human direction.
+* **Text-Free Pointing & Segmentation:** The capability of a vision AI model to directly highlight pixel areas or point to coordinates in an image without requiring descriptive textual labels.
