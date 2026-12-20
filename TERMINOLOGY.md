@@ -1,10 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-20 20:10:00
+Last Updated: 2026-12-20 23:41:35
 
-*   **Full-duplex:** The ability for the AI to listen, "see," and speak/act simultaneously without waiting for a turn, mimicking natural human conversation.
-*   **LoRA (Low-Rank Adaptation):** A technique to fine-tune a model using very few extra parameters, making it faster and cheaper to adapt to specific tasks.
-*   **vLLM:** An open-source library designed to make serving large language models much faster and more memory-efficient.
-*   **Intelligent UI:** A user interface that adapts based on the context of the AI’s response, rather than just showing raw text.
-*   **Segmentation:** The process of dividing a digital image into distinct parts to help the AI identify specific objects or areas.
-*   **ASR (Automatic Speech Recognition):** The technology that enables machines to recognize and transcribe spoken language into text.
+*   **Full-Duplex:** The ability of an AI to listen and speak/respond simultaneously, removing the "walkie-talkie" pause.
+*   **Agentic:** Describes an AI that can perform tasks independently or make decisions on behalf of a user to achieve a goal.
+*   **LoRA (Low-Rank Adaptation):** A technique to "fine-tune" a large AI model on a small amount of data, making it cheaper and faster to train.
+*   **ASR (Automatic Speech Recognition):** Technology that converts spoken language into text.
+*   **Token:** A unit of text or data that AI models process; essentially the "currency" of AI compute.
+*   **vLLM:** A library designed to make serving large language models faster and more efficient in a production environment.
