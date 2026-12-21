@@ -1,10 +1,9 @@
 # AI Terminology
 
-Last Updated: 2026-12-20 23:41:35
+Last Updated: 2026-12-21 05:53:18
 
-*   **Full-Duplex:** The ability of an AI to listen and speak/respond simultaneously, removing the "walkie-talkie" pause.
-*   **Agentic:** Describes an AI that can perform tasks independently or make decisions on behalf of a user to achieve a goal.
-*   **LoRA (Low-Rank Adaptation):** A technique to "fine-tune" a large AI model on a small amount of data, making it cheaper and faster to train.
-*   **ASR (Automatic Speech Recognition):** Technology that converts spoken language into text.
-*   **Token:** A unit of text or data that AI models process; essentially the "currency" of AI compute.
-*   **vLLM:** A library designed to make serving large language models faster and more efficient in a production environment.
+- **Full-Duplex AI:** A communication capability allowing an AI system to process inputs (such as vision or voice) and speak back simultaneously in real time, without waiting for the user to finish speaking.
+- **LoRA (Low-Rank Adaptation):** A fine-tuning technique that freezes original model weights and trains small, lightweight adapter layers, drastically lowering the memory required to specialize models.
+- **Model Router / Switch:** Middleware software that analyzes incoming queries and routes them dynamically to either a small, fast model or a large, powerful frontier model depending on task complexity.
+- **Agentic AI:** AI systems designed to operate autonomously, executing multi-step goals, making decisions, and adjusting their approach without constant step-by-step human prompts.
+- **Visual Grounding / Segmentation:** The ability of a vision-language model to identify, isolate, and point to specific pixels or regions within an image corresponding to a text description.
