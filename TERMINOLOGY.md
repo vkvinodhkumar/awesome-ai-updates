@@ -1,10 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-22 03:58:29
+Last Updated: 2026-12-22 11:45:40
 
-- **Speculative Decoding (DFlash2 Drafters):** A speed-up technique where a smaller, fast model ("the drafter") guesses upcoming text, and a larger model quickly verifies it, resulting in much faster overall output without losing quality.
-- **LoRA (Low-Rank Adaptation):** A technique used to fine-tune large AI models efficiently by adjusting only a tiny fraction of the model's parameters, drastically saving memory and storage.
-- **Embodied AI:** AI systems integrated directly into physical or simulated entities (such as robots or virtual avatars) capable of sensing their environment and taking physical actions.
-- **Model Routing / Switching (Granite Switch):** A control layer that analyzes a user prompt and automatically sends it to the smallest, cheapest model capable of accurately completing the request.
-- **Binary Reverse Engineering:** The process of deconstructing compiled software code to understand its underlying structure and logic, often used in cybersecurity to identify security vulnerabilities.
-- **vLLM:** An open-source library designed to serve large language models at high speed with efficient GPU memory usage.
+*   **Agentic Control:** AI that can perform a series of actions autonomously to achieve a goal, rather than just waiting for user instructions.
+*   **LoRA (Low-Rank Adaptation):** A technique to "teach" an AI a new trick without retraining the whole brain, saving time and money.
+*   **Drafter:** A smaller model that helps a larger, smarter model generate text faster by guessing what comes next.
+*   **Binary Reverse Engineering:** The process of taking a compiled computer program and analyzing it to understand how it works or to find security holes.
+*   **vLLM:** A library designed to help computers run large AI models as quickly and efficiently as possible.
+*   **Segmentation:** A computer vision task where the AI identifies the exact outline of objects in an image.
