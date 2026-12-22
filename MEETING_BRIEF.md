@@ -1,25 +1,22 @@
 # Executive Meeting Brief
 
-- **Key Developments:** The industry is moving toward domain-specific frontier models (Cyber, Physics) and hardware-efficient edge deployment.
-- **Risks:** Rapid acceleration in cyber-offensive and defensive capabilities via AI; increasing dependence on proprietary model "black boxes" for critical research.
-- **Opportunities:** Massive productivity gains in data synthesis (finance/legal) and the ability to run high-performance AI locally (edge computing) without reliance on cloud connectivity.
-- **Recommended Actions:** 
-  1. Audit current software development workflows for integration with agentic coding tools.
-  2. Evaluate edge-compute deployment strategies for data privacy and latency improvements.
-  3. Prepare for a shift in cybersecurity posture as AI-driven vulnerability research becomes standardized.
+*   **Key Developments:** Shift toward high-efficiency edge AI (DFlash2) and specialized financial intelligence; rapid advancement in "Agentic" workflows (coding and robotics).
+*   **Risks:** Increased reliance on complex safety-case internal protocols which may lack external audit transparency; fragmentation of model architectures requiring complex orchestration (Granite Switch).
+*   **Opportunities:** Competitive advantage through specialized AI (Financial/Physics); cost savings and performance gains from deploying models on edge devices (laptops/phones) rather than the cloud.
+*   **Recommended Actions:** (1) Evaluate current workflows for "Agentic" potential to automate coding/logistics; (2) Audit hardware infrastructure to ensure compatibility with optimized edge-deployment tools; (3) Monitor the "Safety Case" framework as a potential benchmark for internal AI governance.
 
 ## Technology Trends
 
-*   **Agentic AI:** A shift from chat-based assistants to models that execute multi-step actions to achieve a specific goal.
-*   **Edge Intelligence:** Moving powerful AI capabilities from remote data centers to personal devices (phones/laptops).
-*   **Specialized Foundation Models:** The era of "one model to rule them all" is giving way to domain-expert models (e.g., Cyber-specific or Physics-specific LLMs).
-*   **Modular Fine-Tuning:** Techniques like LoRA are making it cheap and easy to customize large models for specific industry tasks.
+1.  **Embodied AI:** The transition from "thinking" models to "acting" models that control hardware and physical robotics.
+2.  **Edge-Optimization:** Focused effort on shrinking models to run locally (4.5x faster) to lower latency and increase privacy.
+3.  **Specialized Vertical AI:** The sunsetting of "one-model-fits-all" in favor of financial-tuned or science-tuned domain experts.
+4.  **Agentic Orchestration:** Using adapters (like LoRA or Granite Switch) to allow models to perform multi-step, autonomous tasks rather than simple text responses.
 
 ## Terminology
 
-*   **Agentic Control:** AI that can perform a series of actions autonomously to achieve a goal, rather than just waiting for user instructions.
-*   **LoRA (Low-Rank Adaptation):** A technique to "teach" an AI a new trick without retraining the whole brain, saving time and money.
-*   **Drafter:** A smaller model that helps a larger, smarter model generate text faster by guessing what comes next.
-*   **Binary Reverse Engineering:** The process of taking a compiled computer program and analyzing it to understand how it works or to find security holes.
-*   **vLLM:** A library designed to help computers run large AI models as quickly and efficiently as possible.
-*   **Segmentation:** A computer vision task where the AI identifies the exact outline of objects in an image.
+*   **Agentic Control:** AI that doesn't just chat, but can take multi-step actions (e.g., writing code, moving a robot arm) to achieve a goal.
+*   **Safety Cases:** A formal document or framework that provides evidence that an AI system is safe to operate under specific conditions.
+*   **Drafters (DFlash2):** A small, efficient secondary model that helps a larger, smarter model generate text or actions much faster.
+*   **Segmentation/Pointing:** The ability for an AI to identify specific areas or objects within an image rather than just describing the whole scene.
+*   **LoRA Adapter:** A "plug-in" that adds specific skills or style to a large model without needing to retrain the entire thing, saving money and time.
+*   **vLLM:** A high-speed software engine designed to make large language models run faster on computer servers.
