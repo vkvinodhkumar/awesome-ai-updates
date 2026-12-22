@@ -1,10 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-21 23:06:02
+Last Updated: 2026-12-22 03:58:29
 
-*   **Agentic/Agentic Control:** AI that doesn't just provide text, but takes independent steps (like clicking a button, running code, or adjusting a robot) to achieve a goal.
-*   **Binary Reverse Engineering:** The process of taking finished software and analyzing it to understand how it works or to find security vulnerabilities.
-*   **LoRA (Low-Rank Adaptation):** A technique that makes fine-tuning AI models cheaper and faster by only updating a tiny fraction of the model's parameters.
-*   **vLLM:** A software engine designed to make serving AI models much faster and more memory-efficient.
-*   **MoE (Mixture of Experts):** An architecture where a large model is actually a collection of smaller "expert" sub-models that activate depending on the task, making the model faster and smarter.
-*   **Drafter:** A technique in AI used to speed up token generation, effectively predicting multiple words ahead of the model to reduce latency.
+- **Speculative Decoding (DFlash2 Drafters):** A speed-up technique where a smaller, fast model ("the drafter") guesses upcoming text, and a larger model quickly verifies it, resulting in much faster overall output without losing quality.
+- **LoRA (Low-Rank Adaptation):** A technique used to fine-tune large AI models efficiently by adjusting only a tiny fraction of the model's parameters, drastically saving memory and storage.
+- **Embodied AI:** AI systems integrated directly into physical or simulated entities (such as robots or virtual avatars) capable of sensing their environment and taking physical actions.
+- **Model Routing / Switching (Granite Switch):** A control layer that analyzes a user prompt and automatically sends it to the smallest, cheapest model capable of accurately completing the request.
+- **Binary Reverse Engineering:** The process of deconstructing compiled software code to understand its underlying structure and logic, often used in cybersecurity to identify security vulnerabilities.
+- **vLLM:** An open-source library designed to serve large language models at high speed with efficient GPU memory usage.
