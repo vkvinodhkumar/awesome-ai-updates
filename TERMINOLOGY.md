@@ -1,10 +1,11 @@
 # AI Terminology
 
-Last Updated: 2026-12-23 07:21:47
+Last Updated: 2026-12-23 15:51:43
 
-*   **Agentic Control:** AI that doesn't just provide an answer but can perform tasks (like controlling a robot or writing and deploying code).
-*   **LoRA (Low-Rank Adaptation):** A technique that makes AI models "smarter" in specific areas without having to retrain the entire massive brain of the model, saving time and money.
-*   **vLLM:** A library that makes running large AI models much faster and more efficient on servers.
-*   **Frontier Models:** The most powerful, state-of-the-art AI models available today.
-*   **Safety Cases:** A formal, documented argument that an AI system will be safe to use under specific conditions, backed by data and testing.
-*   **Segmentation:** A computer vision task where an AI identifies and outlines exactly where specific objects are within an image or video.
+*   **GPT-6.3 Astra:** An updated version of OpenAI’s model specialized for reasoning and data analysis in finance.
+*   **Safety Cases:** A documented argument that an AI system will behave safely under defined conditions.
+*   **DFlash2:** An optimization technique that speeds up how AI models "draft" or generate text/responses.
+*   **LoRA (Low-Rank Adaptation):** A method to "fine-tune" a large AI model cheaply by adding a small, efficient layer rather than retraining the whole brain.
+*   **Agentic:** Refers to AI that acts autonomously to achieve a goal rather than just providing a text response.
+*   **vLLM:** A library used to make running large AI models faster and more efficient on servers.
+*   **Segmentation:** The ability of an AI to identify and outline specific objects or areas within an image.

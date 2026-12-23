@@ -1,22 +1,25 @@
 # Executive Meeting Brief
 
-*   **Key Developments:** Rise of "agentic" systems (AI taking physical/digital actions), breakthroughs in scientific modeling, and modular AI architectures (switching/adapter methods).
-*   **Risks:** Reliance on increasingly complex, black-box systems; technical debt associated with rapid model updates; and security risks related to AI-driven automation.
-*   **Opportunities:** Cost-cutting via on-device AI (running models locally); accelerating R&D cycles using AI research agents; and improving sector-specific accuracy with financial/coding specialized modules.
-*   **Recommended Actions:** (1) Evaluate "Agentic" workflows for internal coding or admin tasks; (2) Audit on-device performance to reduce cloud compute bills; (3) Incorporate safety-case documentation into internal AI governance.
+- **Key Developments:** Expansion of domain-specific models (Financial Services); breakthroughs in edge-device speed (4.5x faster mobile inference); and progress in autonomous robotic control.
+- **Risks:** Increased reliance on "Black Box" models for critical physics and financial work; integration challenges between new model-switching (Granite) architectures and existing legacy systems.
+- **Opportunities:** Massive potential for operational cost reduction via edge computing and agentic automation; accelerated R&D via the Voyager initiative.
+- **Recommended Actions:** 
+    1. Assess current AI stack for edge-device optimization (DFlash2).
+    2. Pilot sector-specific AI tools (GPT-6.3 Astra) for high-value back-office tasks.
+    3. Evaluate a model-switching architecture to avoid vendor lock-in.
 
 ## Technology Trends
 
-1.  **On-Device AI:** A push toward optimizing models to run efficiently on edge hardware (phones/laptops) to solve privacy and latency issues.
-2.  **Specialization:** Moving away from "one model for everything" toward a modular approach where base models are augmented by specialized adapters (LoRA/Switch).
-3.  **Agentic AI:** The transition from conversational AI (chatbot) to action-oriented AI (robots, coding agents, screen-pointing agents).
-4.  **Scientific Utility:** Increasing use of LLMs for high-level research simulation, proving AI is an engine for discovery, not just text generation.
+*   **Model Routing/Switching:** Moving away from a single "all-knowing" model toward architectures that route tasks to the most efficient model (e.g., Granite Switch).
+*   **Edge Inference:** A major push to move AI processing from the cloud to local devices (laptops/phones) for privacy and speed.
+*   **Agentic Workflows:** The transition from "chatting" with AI to "tasking" AI with multi-step, autonomous actions that bridge software and physical robotics.
 
 ## Terminology
 
-*   **Agentic Control:** AI that doesn't just provide an answer but can perform tasks (like controlling a robot or writing and deploying code).
-*   **LoRA (Low-Rank Adaptation):** A technique that makes AI models "smarter" in specific areas without having to retrain the entire massive brain of the model, saving time and money.
-*   **vLLM:** A library that makes running large AI models much faster and more efficient on servers.
-*   **Frontier Models:** The most powerful, state-of-the-art AI models available today.
-*   **Safety Cases:** A formal, documented argument that an AI system will be safe to use under specific conditions, backed by data and testing.
-*   **Segmentation:** A computer vision task where an AI identifies and outlines exactly where specific objects are within an image or video.
+*   **GPT-6.3 Astra:** An updated version of OpenAI’s model specialized for reasoning and data analysis in finance.
+*   **Safety Cases:** A documented argument that an AI system will behave safely under defined conditions.
+*   **DFlash2:** An optimization technique that speeds up how AI models "draft" or generate text/responses.
+*   **LoRA (Low-Rank Adaptation):** A method to "fine-tune" a large AI model cheaply by adding a small, efficient layer rather than retraining the whole brain.
+*   **Agentic:** Refers to AI that acts autonomously to achieve a goal rather than just providing a text response.
+*   **vLLM:** A library used to make running large AI models faster and more efficient on servers.
+*   **Segmentation:** The ability of an AI to identify and outline specific objects or areas within an image.
