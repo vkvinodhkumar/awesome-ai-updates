@@ -1,11 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-24 02:47:02
+Last Updated: 2026-12-24 10:40:15
 
-- **Safety Cases:** A structured set of evidence and logical arguments demonstrating that an AI system is safe to train or deploy under defined conditions.
-- **Speculative Drafter (e.g., DFlash2):** A smaller, faster model used alongside a primary model to draft predictions ahead of time, speeding up overall generation rates without losing output quality.
-- **Agentic Control:** System architectures where an AI autonomously plans, reasons, and executes multi-step actions to achieve a high-level goal.
-- **LoRA Adapter (Low-Rank Adaptation):** A parameter-efficient technique that allows fine-tuning large AI models by updating only a tiny set of extra parameters rather than retraining the whole network.
-- **Model Switch / Router:** Software that evaluates incoming prompts and automatically selects the most efficient model (large vs. small) to handle the request.
-- **vLLM:** An open-source, high-throughput serving engine optimized to run large language and visual models with minimal memory overhead.
-- **Visual Segmentation / Pointing:** Multimodal AI capabilities that allow models to identify specific pixel regions or point to objects within an image rather than relying solely on text descriptions.
+- **Safety Case:** A structured, evidence-based document explaining why an AI system is safe to train or deploy under specific conditions.
+- **LoRA (Low-Rank Adaptation):** A parameter-efficient technique used to fine-tune large AI models by altering a tiny fraction of their parameters, drastically saving memory and storage.
+- **Speculative Drafting / Drafters (e.g., DFlash2):** An optimization technique where a smaller, fast model "drafts" token responses that are quickly verified by a larger model, significantly speeding up overall output generation.
+- **Agentic AI:** AI systems capable of operating autonomously to plan, execute multi-step tasks, use external tools, and make decisions with minimal direct human intervention.
+- **Model Router / Switching:** Software that evaluates an incoming prompt and automatically forwards it to the smallest, cheapest model capable of handling the request accurately.
+- **vLLM:** A high-throughput, memory-efficient open-source serving engine designed for running large language and multimodal models effectively.
