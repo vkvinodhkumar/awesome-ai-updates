@@ -1,23 +1,7 @@
 # AI Action Board
 
-Last Updated: 2026-12-23 21:24:09
+Last Updated: 2026-12-24 02:47:02
 
-1. **Audit API Costs:** Initiate a trial of dynamic model-routing techniques to offload routine internal queries away from premium frontier LLMs.
-2. **Review AI Safety Benchmarks:** Align internal security and risk governance protocols with standard "safety case" methodologies for custom model deployments.
-3. **Pilot Edge Agent Capabilities:** Explore localized, on-device models for field workforce operations requiring real-time visual parsing or low-latency responses.
-
-## Technology Trends
-
-1. **Speculative Drafting & Edge Inference Optimization:** Modern techniques like speculative decoding and specialized drafters (e.g., DFlash2) are dramatically lowering latency for models running natively on edge hardware like smartphones and laptops.
-2. **Domain-Specific Frontier Agents:** Platform vendors are shifting from general-purpose assistants to highly specialized agents equipped with integrated research tools, financial data feeds, and localized reasoning engines.
-3. **Spatial & Visual Multimodal Grounding:** Multimodal models are moving beyond basic image description toward fine-grained spatial execution, using text-free pointing, pixel segmentation, and simulated control loops for robotics.
-4. **Dynamic Model Routing Architectures:** Organizations are increasingly utilizing lightweight router models to determine query difficulty dynamically, directing easy tasks to small, fast models and reserving expensive frontier models strictly for complex requests.
-
-## Terminology
-
-- **Safety Cases:** A formal, evidence-based system used to evaluate whether an advanced AI system poses unacceptable risks before initiating training or public deployment.
-- **Speculative Drafter (DFlash2):** A lightweight auxiliary model used alongside a main language model to draft probable upcoming words quickly, speeding up overall text generation without compromising accuracy.
-- **LoRA (Low-Rank Adaptation) Adapter:** A method for fine-tuning large language models efficiently by updating only a tiny fraction of parameter weights, drastically reducing compute costs.
-- **Agentic Control:** The capability of an AI model to make autonomous decisions, formulate step-by-step plans, and execute physical or digital actions based on high-level human goals.
-- **Visual Segmentation:** The computer vision process of partitioning a digital image into distinct regions or object boundaries at the pixel level.
-- **Model Router (Granite Switch):** An intermediary software system that evaluates incoming user requests and directs them to the smallest, most efficient AI model capable of answering the query.
+1. **Audit Enterprise Model Routing:** Evaluate model router implementations to optimize API spend between lightweight local/specialized models and frontier cloud LLMs.
+2. **Review Multi-Agent Governance:** Establish testing protocols for internal projects involving multi-agent workflows to prevent emergent system failures.
+3. **Pilot Edge Optimization Technologies:** Assess low-latency edge frameworks (such as DFlash2 drafters or vLLM extensions) for localized corporate applications.
