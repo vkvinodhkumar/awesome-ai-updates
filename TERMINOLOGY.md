@@ -1,10 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-25 17:53:42
+Last Updated: 2026-12-25 23:08:28
 
-* **Agentic Control:** The ability of an AI system to take autonomous action toward a goal rather than just providing an answer.
-* **Inference:** The process of using a trained AI model to make predictions or generate content (the "running" phase of a model).
-* **LoRA (Low-Rank Adaptation):** A technique used to efficiently fine-tune AI models by only adjusting a small number of parameters, saving time and compute.
-* **vLLM:** A library designed to make serving AI models faster and more efficient, allowing them to handle more traffic with less hardware.
-* **Safety Case:** A documented body of evidence that provides a compelling and valid argument that a system is safe for a given application in a given environment.
-* **Multimodal:** An AI system that can understand and process multiple types of inputs, such as text, images, and video, simultaneously.
+*   **Agentic Control:** The ability of an AI system to take autonomous actions in an environment to achieve a goal, rather than just providing text responses.
+*   **Safety Cases:** A documented collection of evidence and arguments that a system is safe for a specific application; a prerequisite for advanced model releases.
+*   **LoRA (Low-Rank Adaptation):** A technique to "fine-tune" a large AI model efficiently by only updating a tiny fraction of its total parameters.
+*   **vLLM:** A popular, high-performance library used to serve and manage large language models efficiently.
+*   **Drafters (DFlash2):** A small, fast model used to "guess" the next few words; a larger, slower model then verifies them, which drastically increases total generation speed.
+*   **Mixture of Experts (MoE):** An architecture where the model is divided into smaller "experts." When the AI is asked a question, it only activates the parts of its "brain" best suited to answer it.
