@@ -1,10 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-26 10:17:30
+Last Updated: 2026-12-26 16:30:45
 
-- **Safety Cases:** A formal, structured methodology used to demonstrate that a complex system (such as a frontier AI training run) meets rigorous safety and alignment criteria before key development stages.
-- **Multi-Agent Alignment:** The technical practice of ensuring that networks of multiple autonomous AI agents interact and collaborate safely without producing unpredicted emergent behaviors.
-- **Speculative Drafting (DFlash2):** An inference optimization technique where a fast, lightweight "drafting" model generates candidate tokens, which are then validated in parallel by a larger primary model to increase processing speeds.
-- **LoRA Adapters (Low-Rank Adaptation):** A parameter-efficient fine-tuning technique that allows users to adapt foundation models to specific tasks by training small, fast-loading parameter layers without modifying the base model's core weights.
-- **Model Dynamic Routing / Switching:** An architectural mechanism that analyzes an incoming prompt and automatically directs it to the optimal (cheapest, fastest, or most capable) model suited for that task.
-- **Text-Free Pointing & Visual Segmentation:** Advanced multimodal visual features enabling an AI model to highlight, outline, or identify specific visual pixels and coordinates without relying on textual descriptors.
+* **Agentic:** Describes AI that can act autonomously to complete complex, multi-step tasks rather than just responding to a prompt.
+* **Safety Case:** A structured argument, supported by evidence, that a system is safe to operate for a specific purpose.
+* **LoRA (Low-Rank Adaptation):** A technique that allows you to "teach" a large AI model new skills without having to retrain the entire, massive underlying system.
+* **Inference:** The process of an AI model "thinking" or generating an output based on input data.
+* **vLLM (Virtual Large Language Model):** A high-performance library used to speed up the serving of AI models so they can handle more requests faster.
+* **Segmentation:** The ability of an AI to identify and outline specific objects within an image.
