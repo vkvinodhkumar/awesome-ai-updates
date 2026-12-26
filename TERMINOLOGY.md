@@ -1,10 +1,11 @@
 # AI Terminology
 
-Last Updated: 2026-12-25 23:08:28
+Last Updated: 2026-12-26 03:08:16
 
-*   **Agentic Control:** The ability of an AI system to take autonomous actions in an environment to achieve a goal, rather than just providing text responses.
-*   **Safety Cases:** A documented collection of evidence and arguments that a system is safe for a specific application; a prerequisite for advanced model releases.
-*   **LoRA (Low-Rank Adaptation):** A technique to "fine-tune" a large AI model efficiently by only updating a tiny fraction of its total parameters.
-*   **vLLM:** A popular, high-performance library used to serve and manage large language models efficiently.
-*   **Drafters (DFlash2):** A small, fast model used to "guess" the next few words; a larger, slower model then verifies them, which drastically increases total generation speed.
-*   **Mixture of Experts (MoE):** An architecture where the model is divided into smaller "experts." When the AI is asked a question, it only activates the parts of its "brain" best suited to answer it.
+- **Safety Cases:** Structured, evidence-based arguments and technical audits used by AI laboratories to confirm a model meets safety standards before initiating or continuing training.
+- **Speculative Drafters (DFlash2):** Lightweight sub-models that quickly draft predicted tokens, which are then verified in parallel by a larger model, significantly accelerating overall text generation.
+- **LoRA (Low-Rank Adaptation):** A parameter-efficient fine-tuning method that trains a tiny fraction of a model's weights, making domain specialization much cheaper and lighter.
+- **Model Routing / Switch:** An operational layer that evaluates incoming user prompts and automatically assigns them to the smallest, cheapest model capable of completing the request accurately.
+- **Embodied AI:** Artificial intelligence integrated directly into physical objects (like robots or drones) or hardware platforms, allowing models to interact directly with the physical world.
+- **vLLM:** A high-throughput, memory-efficient open-source inference and serving library designed for running large language models in production environments.
+- **Visual Segmentation / Text-Free Pointing:** The ability of an AI vision model to isolate specific regions or coordinates of an image directly (by highlighting pixel masks) rather than outputting written descriptions.
