@@ -1,11 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-26 03:08:16
+Last Updated: 2026-12-26 10:17:30
 
-- **Safety Cases:** Structured, evidence-based arguments and technical audits used by AI laboratories to confirm a model meets safety standards before initiating or continuing training.
-- **Speculative Drafters (DFlash2):** Lightweight sub-models that quickly draft predicted tokens, which are then verified in parallel by a larger model, significantly accelerating overall text generation.
-- **LoRA (Low-Rank Adaptation):** A parameter-efficient fine-tuning method that trains a tiny fraction of a model's weights, making domain specialization much cheaper and lighter.
-- **Model Routing / Switch:** An operational layer that evaluates incoming user prompts and automatically assigns them to the smallest, cheapest model capable of completing the request accurately.
-- **Embodied AI:** Artificial intelligence integrated directly into physical objects (like robots or drones) or hardware platforms, allowing models to interact directly with the physical world.
-- **vLLM:** A high-throughput, memory-efficient open-source inference and serving library designed for running large language models in production environments.
-- **Visual Segmentation / Text-Free Pointing:** The ability of an AI vision model to isolate specific regions or coordinates of an image directly (by highlighting pixel masks) rather than outputting written descriptions.
+- **Safety Cases:** A formal, structured methodology used to demonstrate that a complex system (such as a frontier AI training run) meets rigorous safety and alignment criteria before key development stages.
+- **Multi-Agent Alignment:** The technical practice of ensuring that networks of multiple autonomous AI agents interact and collaborate safely without producing unpredicted emergent behaviors.
+- **Speculative Drafting (DFlash2):** An inference optimization technique where a fast, lightweight "drafting" model generates candidate tokens, which are then validated in parallel by a larger primary model to increase processing speeds.
+- **LoRA Adapters (Low-Rank Adaptation):** A parameter-efficient fine-tuning technique that allows users to adapt foundation models to specific tasks by training small, fast-loading parameter layers without modifying the base model's core weights.
+- **Model Dynamic Routing / Switching:** An architectural mechanism that analyzes an incoming prompt and automatically directs it to the optimal (cheapest, fastest, or most capable) model suited for that task.
+- **Text-Free Pointing & Visual Segmentation:** Advanced multimodal visual features enabling an AI model to highlight, outline, or identify specific visual pixels and coordinates without relying on textual descriptors.
