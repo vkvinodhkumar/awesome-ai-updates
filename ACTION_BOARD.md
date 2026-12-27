@@ -1,6 +1,8 @@
 # AI Action Board
 
-Last Updated: 2026-12-27 07:23:05
+Last Updated: 2026-12-27 15:27:43
 
-* **Audit Agency:** If implementing autonomous agents, initiate a "sandbox" period to monitor agent-to-agent interactions.
-* **Prioritize Edge AI:** Explore how new faster models (LFM3) can reduce current API costs and improve UX by running on user devices.
+1. **Audit Agentic Frameworks:** Conduct security reviews of internal multi-agent deployments to account for non-deterministic inter-agent interaction risks.
+2. **Evaluate Routing Systems:** Pilot intelligent query routers (e.g., Granite Switch) within enterprise application pipelines to minimize API token spend.
+3. **Establish Safety Gates:** Adopt structured "Safety Cases" into internal model lifecycle management policies prior to fine-tuning or deploying autonomous systems.
+4. **Explore Edge Capabilities:** Assess on-device acceleration tools (DFlash2, vLLM enhancements) to support low-latency or offline internal requirements.
