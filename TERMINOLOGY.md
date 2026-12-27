@@ -1,14 +1,11 @@
 # AI Terminology
 
-Last Updated: 2026-12-27 15:27:43
+Last Updated: 2026-12-27 20:46:41
 
-- **Safety Cases:** Structured, evidence-based documentation frameworks used to evaluate risks and decide whether an AI model is safe to train, deploy, or continue operating.
-- **Multi-Agent Alignment:** The practice of ensuring that teams of multiple autonomous AI agents interact predictably and safely with one another, without developing unexpected or harmful collective behaviors.
-- **GPT-6.3 Astra:** OpenAI’s specialized variant of its foundation model architecture targeted at high-level financial analysis, deep reasoning, and market research.
-- **Speculative Drafter (DFlash2):** A small, fast secondary model that predicts and drafts tokens ahead of a larger primary model, significantly increasing overall generation speeds without losing output quality.
-- **Liquid Foundation Model (LFM):** A class of non-transformer AI models designed for high efficiency, dynamic continuous-time adaptation, and fast execution on resource-constrained hardware.
-- **Isaac Sim & Jetson Orin Nano:** NVIDIA's physics simulation environment (Isaac Sim) paired with its compact, low-power hardware module (Jetson Orin Nano) used to build and deploy robotics applications.
-- **LoRA Adapter (Low-Rank Adaptation):** A parameter-efficient fine-tuning method that modifies a small subset of model weights, allowing foundational models to learn specialized skills quickly and cheaply.
-- **vLLM:** A high-throughput, low-latency open-source serving engine optimized for running and managing large language and vision models efficiently.
-- **Segmentation & Text-Free Pointing:** Multimodal vision techniques that allow an AI to identify specific pixel regions or point directly to visual elements on a screen without needing text labels.
-- **Model Routing / Switch:** Software mechanism that automatically evaluates an incoming prompt and selects the optimal model (balancing cost, speed, and accuracy requirements) to generate the answer.
+- **GPT-6.3 Astra:** OpenAI's specialized, domain-tuned variant of their frontier model architecture optimized for complex financial analysis, data lookup, and market reasoning.
+- **Safety Cases:** A formal, evidence-based methodology used to evaluate risk parameters (such as containment and alignment) before deciding to start, pause, or terminate an AI model training run.
+- **DFlash2 Drafters:** A speculative decoding technique where a smaller, ultra-fast "drafting" model predicts upcoming tokens to accelerate the execution speed of a larger base model on lower-power hardware.
+- **LoRA (Low-Rank Adaptation):** A parameter-efficient fine-tuning method that freezes the main weights of a pre-trained model and injects lightweight, trainable rank decomposition matrices, reducing memory requirements for specialized tasks.
+- **vLLM:** A high-throughput, memory-efficient open-source inference engine optimized for serving large language and multimodal models in production environments.
+- **Agentic Control:** The capability of an AI system to autonomously break down high-level goal prompts into multi-step tactical execution plans, coordinating actions in software environments or physical hardware.
+- **Model Router / Switcher (e.g., Granite Switch):** An architectural layer that evaluates incoming user prompts and dynamically routes them to either a small, inexpensive model or a large frontier model depending on the required reasoning complexity.
