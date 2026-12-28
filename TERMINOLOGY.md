@@ -1,11 +1,11 @@
 # AI Terminology
 
-Last Updated: 2026-12-28 09:57:57
+Last Updated: 2026-12-28 20:54:28
 
-- **Safety Cases:** A formal methodology and documentation framework used to prove that a complex system (like a giant AI model) meets predefined safety, containment, and alignment standards before deployment or further training.
-- **Agentic Behavior:** The ability of an AI system to act autonomously, break high-level goals into sequential steps, use software tools, and adapt its actions based on environment feedback without step-by-step human intervention.
-- **Speculative Decoding (DFlash2 Drafters):** An inference optimization technique where a tiny, fast model (the "drafter") quickly predicts incoming words or tokens, and a larger, smarter model verifies them in parallel to speed up total text generation.
-- **Model Routing / Switch Architectures:** An intelligent traffic manager for AI requests that evaluates incoming prompts and sends simple tasks to quick, low-cost models, while directing complex prompts to high-capability frontier models.
-- **LoRA (Low-Rank Adaptation):** A computational method for fine-tuning AI models that trains only a tiny fraction of the total model parameters, vastly reducing memory usage, storage costs, and training times.
-- **Embodied AI & Sim2Real (Isaac Sim):** Developing AI models that operate inside physical hardware (like robots), often trained inside virtual, hyper-realistic simulation environments ("Sim") before being transferred to physical hardware ("Real").
-- **Segmentation and Text-Free Pointing:** Computer vision capabilities that allow an AI model to highlight exact pixel outlines of objects in an image ("segmentation") or visually reference specific locations without relying on text coordinates ("pointing").
+- **Safety Case:** A structured, evidence-based argument that demonstrates a system (such as an advanced AI model) is safe to train or deploy under defined operational conditions.
+- **Multi-Agent Emergence:** Complex or unexpected collective behaviors that arise when multiple independent AI agents interact with each other in a shared system.
+- **Speculative Drafter (DFlash2):** A smaller, faster secondary model used alongside a primary LLM to predict draft tokens quickly, accelerating overall text generation speed.
+- **LoRA Adapter (Low-Rank Adaptation):** A lightweight fine-tuning technique that allows users to customize large AI models efficiently by updating a tiny fraction of their internal parameters.
+- **Dynamic Model Routing (Granite Switch):** A mechanism that evaluates incoming prompts and automatically routes them to the cheapest or best-suited model capable of handling the task.
+- **Visual Pointing & Segmentation:** The capability of a vision-language model to precisely identify, highlight, or outline specific pixels or visual regions within an image without requiring text label inputs.
+- **Embodied AI:** AI algorithms integrated into physical entities (such as robots, drones, or simulated digital twins) that allow them to perceive their surroundings and take physical actions.

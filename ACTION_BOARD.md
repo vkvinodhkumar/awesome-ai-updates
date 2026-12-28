@@ -1,7 +1,7 @@
 # AI Action Board
 
-Last Updated: 2026-12-28 09:57:57
+Last Updated: 2026-12-28 20:54:28
 
-- **Audit Multi-Agent Architectures:** Institute strict sandboxing, monitoring, and verification protocols for any deployed internal multi-agent workflows.
-- **Implement Model Routing Protocols:** Transition internal AI pipelines away from single-model monoliths toward multi-tier architectures using dynamic query routing.
-- **Adopt Structured Safety Frameworks:** Evaluate internal development processes against formal "safety case" methodologies prior to training or deploying fine-tuned internal models.
+1. **Evaluate Dynamic Routing:** Pilot query-routing engines (such as Granite Switch) within enterprise architectures to optimize token costs between small models and frontier APIs.
+2. **Review Multi-Agent Governance:** Audit internal multi-agent orchestrations against emergent behavior safety frameworks before granting full autonomous API access.
+3. **Assess Edge Hardware Deployment:** Test lightweight drafters (like DFlash2) for internal applications requiring high speed, low latency, or strict local data processing on mobile/laptop hardware.
