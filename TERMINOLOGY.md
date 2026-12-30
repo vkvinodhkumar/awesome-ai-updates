@@ -1,10 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-30 22:02:15
+Last Updated: 2026-12-30 23:45:48
 
-*   **Agentic Control:** The ability of an AI to act autonomously on behalf of a user to complete a multi-step task without constant intervention.
-*   **LoRA (Low-Rank Adaptation):** A technique to "teach" an AI a new skill without rewriting the entire model, making it much faster and cheaper to customize.
-*   **Safety Case:** A structured, documented argument that an AI system is safe to operate under specific conditions.
-*   **Inference:** The process of an AI "thinking" and producing an output after it has already been trained.
-*   **vLLM:** A high-speed engine used to manage the delivery (serving) of AI models to users.
-*   **Multi-modal:** An AI system that can understand and process different types of information at once (e.g., text, images, and visual pointing).
+- **Safety Case:** A structured, evidence-based document demonstrating that a complex, high-risk system (like a frontier AI model) will operate safely under defined conditions before training or release.
+- **Multi-Agent Systems:** AI architectures where multiple independent AI agents communicate, negotiate, and collaborate to solve complex, multi-step tasks.
+- **Drafter (Speculative Decoding):** A smaller, hyper-fast model used to quickly draft candidate tokens, which are then verified in parallel by a larger model, significantly accelerating overall output generation.
+- **LoRA (Low-Rank Adaptation):** A parameter-efficient fine-tuning (PEFT) technique that updates a tiny fraction of an AI model's weights, making customization significantly faster and cheaper.
+- **Model Router / Switcher:** An architectural layer that inspects an incoming user request and routes it to the most efficient model available (e.g., sending basic queries to a fast small model and complex prompts to a frontier model).
+- **vLLM:** An open-source framework optimized for serving Large Language Models with high throughput, low latency, and memory-efficient token management.
