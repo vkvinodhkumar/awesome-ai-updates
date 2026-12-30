@@ -1,10 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-30 09:31:02
+Last Updated: 2026-12-30 22:02:15
 
-* **Agentic:** Refers to an AI system that can act autonomously to achieve a goal rather than simply responding to a user prompt.
-* **LoRA Adapter:** A small, lightweight file that "fine-tunes" a large model for a specific task without needing to retrain the whole model.
-* **Drafter:** A technique used to speed up AI generation by having a smaller model "draft" the output, which the larger model then verifies.
-* **Inference:** The process of using a trained AI model to make predictions or generate content.
-* **Safety Case:** A structured, documented argument that a system will operate safely within its intended environment.
-* **vLLM:** A library designed to make serving large language models (running them for users) significantly faster and more efficient.
+*   **Agentic Control:** The ability of an AI to act autonomously on behalf of a user to complete a multi-step task without constant intervention.
+*   **LoRA (Low-Rank Adaptation):** A technique to "teach" an AI a new skill without rewriting the entire model, making it much faster and cheaper to customize.
+*   **Safety Case:** A structured, documented argument that an AI system is safe to operate under specific conditions.
+*   **Inference:** The process of an AI "thinking" and producing an output after it has already been trained.
+*   **vLLM:** A high-speed engine used to manage the delivery (serving) of AI models to users.
+*   **Multi-modal:** An AI system that can understand and process different types of information at once (e.g., text, images, and visual pointing).
