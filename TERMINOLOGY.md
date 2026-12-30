@@ -1,10 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-30 01:56:07
+Last Updated: 2026-12-30 09:31:02
 
-- **Safety Cases:** A formal, documented methodology comprising structured arguments and evidence demonstrating that a high-risk system (such as a frontier AI training run) is safe to operate or proceed.
-- **LoRA (Low-Rank Adaptation) Adapter:** A parameter-efficient fine-tuning technique that freezes existing foundation model weights and injects small, trainable rank decomposition matrices, reducing memory requirements for customization.
-- **Speculative Drafter (DFlash2):** A lightweight auxiliary model running alongside a primary LLM to predict draft tokens in advance, speeding up generation without sacrificing output quality.
-- **Agentic Control:** System architectures where an AI autonomously plans, reasons, and executes multi-step sequences of actions (such as guiding physical robots or executing code) based on goal-oriented prompts.
-- **Model Switching / Dynamic Routing:** The practice of using a fast, cheap router model to evaluate incoming prompts and direct them to the most cost-effective model capable of handling the request.
-- **vLLM:** An open-source, high-throughput LLM serving engine designed to optimize memory management and speed up real-time inference execution.
+* **Agentic:** Refers to an AI system that can act autonomously to achieve a goal rather than simply responding to a user prompt.
+* **LoRA Adapter:** A small, lightweight file that "fine-tunes" a large model for a specific task without needing to retrain the whole model.
+* **Drafter:** A technique used to speed up AI generation by having a smaller model "draft" the output, which the larger model then verifies.
+* **Inference:** The process of using a trained AI model to make predictions or generate content.
+* **Safety Case:** A structured, documented argument that a system will operate safely within its intended environment.
+* **vLLM:** A library designed to make serving large language models (running them for users) significantly faster and more efficient.
