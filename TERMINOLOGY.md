@@ -1,12 +1,10 @@
 # AI Terminology
 
-Last Updated: 2026-12-31 06:48:02
+Last Updated: 2026-12-31 15:26:58
 
-- **Speculative Drafter (DFlash2):** A small, fast secondary model that quickly predicts upcoming text tokens so a larger main model can verify them in parallel, speeding up total output times.
-- **Safety Case:** A structured, evidence-based document and monitoring setup used to prove a system meets predefined safety standards before continuing development or deployment.
-- **Model Switch / Router:** An automated software layer that reads an incoming query, evaluates its difficulty, and sends it to the most efficient model suitable for the task.
-- **LoRA Adapter (Low-Rank Adaptation):** A lightweight add-on file that modifies specific behaviors of a large pre-trained model without needing to retrain the entire network.
-- **Multi-Agent Systems:** AI setups where multiple autonomous agents interact, collaborate, or negotiate to accomplish complex multi-step goals.
-- **Segmentation & Text-Free Pointing:** The ability of a vision AI model to directly highlight or pinpoint exact pixel regions within an image without converting the information into text descriptions first.
-- **vLLM:** An open-source, high-speed software library designed for serving visual and text language models efficiently with low memory overhead.
-- **Liquid Foundation Models (LFM):** A class of AI models inspired by adaptive biological networks designed to process streaming data and run efficiently on edge hardware.
+*   **Agentic:** AI that can act autonomously to complete a goal rather than just answering a question.
+*   **Alignment:** Ensuring that the goals and actions of an AI match human intent and values.
+*   **Safety Case:** A structured, evidence-based argument that a system is safe to operate for a specific purpose.
+*   **Edge Device:** Hardware like a phone or laptop that processes data locally rather than relying on a remote server.
+*   **LoRA (Low-Rank Adaptation):** A technical trick that allows researchers to fine-tune a massive AI model for a specific task using only a small amount of extra data, saving time and money.
+*   **Segmentation:** A computer vision technique that allows the AI to distinguish and outline specific objects within an image.
