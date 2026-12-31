@@ -1,10 +1,12 @@
 # AI Terminology
 
-Last Updated: 2026-12-30 23:45:48
+Last Updated: 2026-12-31 06:48:02
 
-- **Safety Case:** A structured, evidence-based document demonstrating that a complex, high-risk system (like a frontier AI model) will operate safely under defined conditions before training or release.
-- **Multi-Agent Systems:** AI architectures where multiple independent AI agents communicate, negotiate, and collaborate to solve complex, multi-step tasks.
-- **Drafter (Speculative Decoding):** A smaller, hyper-fast model used to quickly draft candidate tokens, which are then verified in parallel by a larger model, significantly accelerating overall output generation.
-- **LoRA (Low-Rank Adaptation):** A parameter-efficient fine-tuning (PEFT) technique that updates a tiny fraction of an AI model's weights, making customization significantly faster and cheaper.
-- **Model Router / Switcher:** An architectural layer that inspects an incoming user request and routes it to the most efficient model available (e.g., sending basic queries to a fast small model and complex prompts to a frontier model).
-- **vLLM:** An open-source framework optimized for serving Large Language Models with high throughput, low latency, and memory-efficient token management.
+- **Speculative Drafter (DFlash2):** A small, fast secondary model that quickly predicts upcoming text tokens so a larger main model can verify them in parallel, speeding up total output times.
+- **Safety Case:** A structured, evidence-based document and monitoring setup used to prove a system meets predefined safety standards before continuing development or deployment.
+- **Model Switch / Router:** An automated software layer that reads an incoming query, evaluates its difficulty, and sends it to the most efficient model suitable for the task.
+- **LoRA Adapter (Low-Rank Adaptation):** A lightweight add-on file that modifies specific behaviors of a large pre-trained model without needing to retrain the entire network.
+- **Multi-Agent Systems:** AI setups where multiple autonomous agents interact, collaborate, or negotiate to accomplish complex multi-step goals.
+- **Segmentation & Text-Free Pointing:** The ability of a vision AI model to directly highlight or pinpoint exact pixel regions within an image without converting the information into text descriptions first.
+- **vLLM:** An open-source, high-speed software library designed for serving visual and text language models efficiently with low memory overhead.
+- **Liquid Foundation Models (LFM):** A class of AI models inspired by adaptive biological networks designed to process streaming data and run efficiently on edge hardware.
