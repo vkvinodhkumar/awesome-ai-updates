@@ -1,10 +1,11 @@
 # AI Terminology
 
-Last Updated: 2026-12-31 21:56:41
+Last Updated: 2027-01-01 02:51:51
 
-*   **Alignment:** Ensuring that AI systems do what humans actually intend for them to do, rather than simply following literal, sometimes dangerous, instructions.
-*   **Safety Cases:** A documented argument that a system is safe for a specific purpose, usually involving a mix of evidence, testing, and risk analysis.
-*   **Agentic:** The capability of an AI to act autonomously, make decisions, and use external tools to complete a goal without step-by-step human prompts.
-*   **LoRA (Low-Rank Adaptation):** A technique to "fine-tune" a large AI model cheaply by only adjusting a small number of parameters rather than the whole model.
-*   **Edge Devices:** Physical hardware like laptops, smartphones, or robotic sensors that process data locally instead of sending it to a remote data center.
-*   **vLLM:** A software engine designed to serve AI models quickly and efficiently by managing memory and processing requests at high speeds.
+- **Safety Cases:** A formal, documented demonstration of safety operationalized through measurable checkpoints (alignment, containment, real-time monitoring) used to decide whether to start, pause, or launch an AI training run.
+- **Multi-Agent Emergent Behavior:** Unexpected strategies, communication patterns, or behaviors that arise spontaneously when multiple autonomous AI agents interact within a shared system.
+- **Speculative Drafters (DFlash2):** Small, fast auxiliary models used alongside larger models to generate draft tokens quickly, dramatically increasing overall text-generation speed on resource-constrained devices.
+- **LoRA (Low-Rank Adaptation) Harness Adapters:** Modular, lightweight parameter add-ons that customize pre-trained base models for specific tasks (like coding) without needing to re-train the underlying model.
+- **Visual Segmentation and Text-Free Pointing:** Multimodal capabilities that allow an AI model to identify, isolate, and point to specific pixel regions within an image or UI directly without relying on text annotations.
+- **vLLM:** An open-source high-throughput inference engine designed to efficiently serve large language models with optimized memory usage and hardware execution.
+- **Agentic Resource Discovery:** Protocols that enable autonomous AI agents to search, select, and connect to structured and unstructured data sources across the internet on their own.
