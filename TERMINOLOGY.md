@@ -1,10 +1,11 @@
 # AI Terminology
 
-Last Updated: 2027-01-01 11:25:17
+Last Updated: 2027-01-01 20:05:20
 
-- **Agentic AI:** AI systems designed to operate autonomously, executing multi-step tasks, retrieving resources, and making decisions with minimal step-by-step human intervention.
-- **Safety Cases:** A structured set of evidence and rationale used by AI labs to verify that a system meets critical security, alignment, and safety thresholds prior to training or deployment.
-- **Drafter Models (Speculative Decoding):** A technical strategy where a smaller, faster "drafter" model predicts text outputs that a larger model quickly validates, drastically increasing generation speed.
-- **LoRA (Low-Rank Adaptation):** An efficient fine-tuning technique that updates only a small fraction of a model's weights, significantly reducing compute costs and memory usage.
-- **Embodied AI:** AI systems integrated directly into physical or simulated physical systems (like robots) to understand spatial environments and perform physical actions.
-- **Segmentation and Text-Free Pointing:** Computer vision capabilities that allow an AI to identify specific pixel regions or point to exact spatial locations on a visual screen without needing textual labels.
+- **Safety Cases:** A formal, structured argument supported by evidence demonstrating that a complex system (such as an AI model training run) will operate safely within its intended environment.
+- **Emergent Behavior:** Unplanned or non-programmed capabilities or actions that arise spontaneously in complex systems (such as teams of interacting AI agents).
+- **Speculative Drafting (DFlash2 Drafters):** An optimization technique where a smaller, faster model (the "drafter") rapidly predicts potential outputs, which a larger model then verifies in parallel, dramatically increasing inference speed.
+- **LoRA (Low-Rank Adaptation):** A parameter-efficient fine-tuning technique that updates a small set of model weights rather than retraining the entire neural network, saving memory and compute.
+- **Agentic Control:** System architectures where an AI autonomously plans, reasons, and executes multi-step tasks across real-world or simulated environments based on high-level human directives.
+- **Spatial Pointing and Segmentation:** The ability of a vision-language model to accurately identify, outline, and output specific 2D/3D visual coordinates of objects within an image or video feed.
+- **vLLM:** A high-throughput, low-latency open-source serving engine designed for running and serving Large Language Models efficiently.
