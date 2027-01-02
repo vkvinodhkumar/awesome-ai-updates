@@ -1,7 +1,7 @@
 # AI Action Board
 
-Last Updated: 2027-01-02 01:17:07
+Last Updated: 2027-01-02 07:54:56
 
-1.  **Audit AI Strategy:** Transition from pilot chatbot projects to "Agentic" workflows that can execute end-to-end tasks.
-2.  **Evaluate Safety Infrastructure:** Review internal AI governance against the new "safety case" methodologies discussed by OpenAI.
-3.  **Prioritize Edge AI:** Investigate local inference opportunities to reduce dependency on cloud costs and data latency.
+1. **Audit Enterprise Workflows:** Evaluate internal financial and media workflows for integration opportunities with domain-optimized models.
+2. **Review AI Safety Procedures:** Implement formalized "safety case" methodologies for internal proprietary model fine-tuning and deployment.
+3. **Assess Edge Infrastructure:** Pilot speculative drafting (e.g., DFlash2 techniques) to optimize response latency and lower cloud compute expenses for internal tools.
