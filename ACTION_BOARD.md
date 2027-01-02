@@ -1,8 +1,7 @@
 # AI Action Board
 
-Last Updated: 2027-01-01 20:05:20
+Last Updated: 2027-01-02 01:17:07
 
-- **Audit Agent Infrastructure:** Review current multi-agent workflow implementations to ensure adequate containment, human-in-the-loop oversight, and security protocols against emergent behavior.
-- **Evaluate Vertical Models:** Pilot specialized financial tools (GPT-6.3 Astra) within analytical business units to benchmark productivity gains against base LLMs.
-- **Optimize Infrastructure Budgets:** Task engineering leadership with testing speculative decoding (DFlash2) and vLLM integration to reduce cloud infrastructure expenditures.
-- **Adopt Safety Case Frameworks:** Implement formal safety assessment criteria for internal AI fine-tuning and autonomous tool access prior to production rollout.
+1.  **Audit AI Strategy:** Transition from pilot chatbot projects to "Agentic" workflows that can execute end-to-end tasks.
+2.  **Evaluate Safety Infrastructure:** Review internal AI governance against the new "safety case" methodologies discussed by OpenAI.
+3.  **Prioritize Edge AI:** Investigate local inference opportunities to reduce dependency on cloud costs and data latency.
